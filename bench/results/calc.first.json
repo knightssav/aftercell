@@ -1,0 +1,352 @@
+[
+  {
+    "file": "calc-00.json",
+    "font": "Liberation Sans",
+    "size": 10,
+    "dpr": 1.25,
+    "exactShape": true,
+    "flags": 6,
+    "suggestions": [],
+    "cells": 60,
+    "numeric": 45,
+    "missed": 1,
+    "missedUnflagged": 1,
+    "suggestedRight": 0,
+    "suggestedWrong": 0,
+    "errors": [
+      [
+        "D5",
+        "$8,097.84",
+        "$8.097.84",
+        88,
+        null
+      ]
+    ],
+    "found": [
+      8,
+      1
+    ],
+    "reference": [
+      18,
+      0
+    ]
+  },
+  {
+    "file": "calc-01.json",
+    "font": "Liberation Serif",
+    "size": 11,
+    "dpr": 1.5,
+    "exactShape": true,
+    "flags": 2,
+    "suggestions": [],
+    "cells": 60,
+    "numeric": 44,
+    "missed": 0,
+    "missedUnflagged": 0,
+    "suggestedRight": 0,
+    "suggestedWrong": 0,
+    "errors": [],
+    "found": [
+      9,
+      0
+    ],
+    "reference": [
+      9,
+      0
+    ]
+  },
+  {
+    "file": "calc-02.json",
+    "font": "DejaVu Sans",
+    "size": 12,
+    "dpr": 2,
+    "exactShape": true,
+    "flags": 0,
+    "suggestions": [],
+    "cells": 60,
+    "numeric": 45,
+    "missed": 0,
+    "missedUnflagged": 0,
+    "suggestedRight": 0,
+    "suggestedWrong": 0,
+    "errors": [],
+    "found": [
+      18,
+      0
+    ],
+    "reference": [
+      18,
+      0
+    ]
+  },
+  {
+    "file": "calc-03.json",
+    "font": "Open Sans",
+    "size": 10,
+    "dpr": 1.25,
+    "exactShape": true,
+    "flags": 3,
+    "suggestions": [],
+    "cells": 60,
+    "numeric": 45,
+    "missed": 2,
+    "missedUnflagged": 1,
+    "suggestedRight": 0,
+    "suggestedWrong": 0,
+    "errors": [
+      [
+        "D2",
+        "$7,795.86",
+        "$7.795.86",
+        90,
+        null
+      ],
+      [
+        "B6",
+        "31",
+        "3",
+        34,
+        null
+      ]
+    ],
+    "found": [
+      7,
+      1
+    ],
+    "reference": [
+      18,
+      0
+    ]
+  },
+  {
+    "file": "calc-04.json",
+    "font": "Liberation Mono",
+    "size": 11,
+    "dpr": 2,
+    "exactShape": true,
+    "flags": 0,
+    "suggestions": [],
+    "cells": 60,
+    "numeric": 44,
+    "missed": 1,
+    "missedUnflagged": 1,
+    "suggestedRight": 0,
+    "suggestedWrong": 0,
+    "errors": [
+      [
+        "F3",
+        "$16,765.80",
+        "$16, 765.80",
+        85,
+        null
+      ]
+    ],
+    "found": [
+      9,
+      1
+    ],
+    "reference": [
+      9,
+      1
+    ]
+  },
+  {
+    "file": "calc-05.json",
+    "font": "Liberation Sans",
+    "size": 9,
+    "dpr": 1,
+    "exactShape": true,
+    "flags": 16,
+    "suggestions": [],
+    "cells": 60,
+    "numeric": 44,
+    "missed": 18,
+    "missedUnflagged": 9,
+    "suggestedRight": 0,
+    "suggestedWrong": 0,
+    "errors": [
+      [
+        "B2",
+        "38",
+        "338",
+        75,
+        null
+      ],
+      [
+        "D2",
+        "$11,968.48",
+        "511,968.48",
+        50,
+        null
+      ],
+      [
+        "D3",
+        "$15,494.40",
+        "515,494.40",
+        23,
+        null
+      ],
+      [
+        "B4",
+        "40",
+        "a0",
+        73,
+        null
+      ],
+      [
+        "D4",
+        "$9,536.80",
+        "59,536.80",
+        51,
+        null
+      ],
+      [
+        "B5",
+        "9",
+        ".",
+        64,
+        null
+      ],
+      [
+        "F5",
+        "$105.88",
+        "$105.86",
+        48,
+        null
+      ],
+      [
+        "D6",
+        "$30,796.15",
+        "530,796.15",
+        48,
+        null
+      ],
+      [
+        "B7",
+        "44",
+        "a4",
+        72,
+        null
+      ],
+      [
+        "E7",
+        "5%",
+        "S%",
+        79,
+        null
+      ],
+      [
+        "B8",
+        "86",
+        "a6",
+        81,
+        null
+      ],
+      [
+        "D8",
+        "$35,964.34",
+        "535,964.34",
+        68,
+        null
+      ],
+      [
+        "E8",
+        "5%",
+        "S%",
+        80,
+        null
+      ],
+      [
+        "B9",
+        "33",
+        "a3",
+        74,
+        null
+      ],
+      [
+        "C9",
+        "$95.94",
+        "$95.04",
+        86,
+        null
+      ],
+      [
+        "D9",
+        "$3,166.02",
+        "83,186.02",
+        22,
+        null
+      ],
+      [
+        "B10",
+        "89",
+        "a9",
+        90,
+        null
+      ],
+      [
+        "F10",
+        "$8,111.82",
+        "$6,111 82",
+        25,
+        null
+      ]
+    ],
+    "found": [
+      0,
+      0
+    ],
+    "reference": [
+      9,
+      0
+    ]
+  },
+  {
+    "file": "calc-06.json",
+    "font": "DejaVu Serif",
+    "size": 14,
+    "dpr": 2,
+    "exactShape": true,
+    "flags": 0,
+    "suggestions": [],
+    "cells": 60,
+    "numeric": 44,
+    "missed": 0,
+    "missedUnflagged": 0,
+    "suggestedRight": 0,
+    "suggestedWrong": 0,
+    "errors": [],
+    "found": [
+      9,
+      0
+    ],
+    "reference": [
+      9,
+      0
+    ]
+  },
+  {
+    "file": "calc-07.json",
+    "font": "Noto Sans",
+    "size": 12,
+    "dpr": 1.75,
+    "exactShape": true,
+    "flags": 0,
+    "suggestions": [],
+    "cells": 60,
+    "numeric": 44,
+    "missed": 0,
+    "missedUnflagged": 0,
+    "suggestedRight": 0,
+    "suggestedWrong": 0,
+    "errors": [],
+    "found": [
+      9,
+      0
+    ],
+    "reference": [
+      9,
+      0
+    ]
+  }
+]

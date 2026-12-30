@@ -1,0 +1,12 @@
+{
+  "study": "Post hoc. Scripted correct and reversed answers only. No human trials.",
+  "seed": 120512,
+  "tables": 500,
+  "cases": 1000,
+  "asked": 996,
+  "correctAnswerPasses": 996,
+  "reversedAnswerPasses": 0,
+  "fallbackCases": 4,
+  "fallbackPasses": 2,
+  "firstRulePasses": 500
+}

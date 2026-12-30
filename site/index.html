@@ -1,0 +1,131 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#103f35">
+  <title>Aftercell · Same numbers. Two payouts.</title>
+  <meta name="description" content="Find the ticket price that exposes a disputed venue fee. Compare tour settlements and quotes, then take both models into Excel. Local, open source, no account.">
+  <meta property="og:title" content="Aftercell · Same numbers. Two payouts.">
+  <meta property="og:description" content="One price change exposes a $400 difference. Try it in Excel and rebuild the rules from a static table.">
+  <meta property="og:image" content="https://aftercell-xlsx.vercel.app/settlement.png">
+  <link rel="icon" href="/mark.svg">
+  <link rel="stylesheet" href="/main.css">
+  <script src="/price.js" defer></script>
+</head>
+<body>
+  <header class="frame top">
+    <a class="logo" href="/"><img alt="" src="/mark.svg" width="35" height="35">Aftercell</a>
+    <nav aria-label="Main">
+      <a href="#watch">Demo</a><a href="/evidence/">Evidence</a><a href="/field-test/">Field test</a>
+      <a class="source" href="/Aftercell-source.zip" download>Source code</a>
+    </nav>
+  </header>
+  <main>
+    <div class="frame hero">
+      <section class="lead">
+        <p class="kicker">Tour settlements &amp; quotes</p>
+        <h1>Same numbers.<br><span>Two payouts.</span></h1>
+        <p>A tour settled at <strong>$35,000</strong>. Was the venue fee 10% of sales or $5 per ticket? Both fit every city. Change one price and see what’s at stake.</p>
+        <div class="actions">
+          <a class="button" href="/Compare.xlsx" download>Download Compare.xlsx</a>
+          <a class="button secondary" href="/app/">Open Aftercell</a>
+        </div>
+        <p class="footnote">In Excel or LibreOffice, change the blue cell <b>B3</b> from 50 to 75.</p>
+      </section>
+      <section class="sheet" aria-label="Interactive payout comparison">
+        <div class="sheet-top"><b>Austin, TX</b><span>160 tickets sold</span></div>
+        <div class="control">
+          <div><label for="price">Ticket price</label><output for="price" id="shown">$75</output></div>
+          <input id="price" type="range" min="25" max="100" step="1" value="75" aria-valuetext="$75">
+          <div class="ticks" aria-label="Example prices">
+            <button type="button" data-price="25">$25</button>
+            <button type="button" data-price="50">$50</button>
+            <button type="button" data-price="75" aria-pressed="true">$75</button>
+            <button type="button" data-price="100">$100</button>
+          </div>
+        </div>
+        <table>
+          <thead><tr><th>Fee rule</th><th>Austin fee</th><th>Tour payout</th></tr></thead>
+          <tbody>
+            <tr><th scope="row">10% of sales</th><td id="pctFee">$1,200</td><td id="pct">$38,600</td></tr>
+            <tr><th scope="row">$5 per ticket</th><td id="flatFee">$800</td><td id="flat">$39,000</td></tr>
+          </tbody>
+        </table>
+        <div class="result" aria-live="polite" aria-atomic="true"><div><b>Payout gap</b><span id="why">The per-ticket deal pays more.</span></div><strong id="gap">$400</strong></div>
+        <div class="slip"><span>Five-city example</span><button id="reset" type="button">Reset to $50</button></div>
+      </section>
+    </div>
+    <section class="dark" id="watch">
+      <div class="frame story">
+        <div>
+          <p class="kicker">The 36-second demo</p>
+          <h2>What should the venue take?</h2>
+          <p>Aftercell starts with a table of numbers. It finds two possible formulas, then picks an input that makes them disagree.</p>
+          <p>Check a later report or bring both possibilities to the negotiating table.</p>
+          <a href="/Aftercell-demo.mp4" download>Save the video</a>
+        </div>
+        <div>
+          <video aria-label="Comparing the $35,000 settlement in a spreadsheet and the Aftercell app" poster="/settlement.png" controls playsinline preload="none" width="1280" height="720">
+            <source src="/Aftercell-demo.mp4" type="video/mp4">
+          </video>
+          <details><summary>Read the demo transcript</summary>
+            <p>The silent demo opens in LibreOffice. Both contracts pay $35,000 at $50 a ticket. Changing Austin to $75 gives $38,600 and $39,000. The app starts with the exact numbers and asks about a $60 ticket. One fee becomes $960, the other stays at $800.</p>
+            <p>The slider shows how the gap grows. You can export both models. A second report supports the percentage rule. At the end, the app reads a clean crop of the same table. Review every digit before using an image.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+    <section class="frame split">
+      <div><p class="kicker">Inside the workbook</p>
+        <h2>A choice stays a choice.</h2>
+        <p>When someone picks a rule, Excel keeps the label <strong>Operator assertion</strong>. The other formula stays alongside it and recalculates with the same inputs.</p>
+        <p>Open the <a href="/Box-Office.xlsx" download>percentage workbook</a> or the <a href="/Per-ticket.xlsx" download>per-ticket workbook</a>. Set <strong>Live!C2</strong> to 75, then read the two fees on <strong>Assertions</strong>.</p>
+      </div>
+      <div class="record">
+        <h3>Assertions <span>Live!E2</span></h3>
+        <p>Operator assertion</p>
+        <dl>
+          <div><dt>Chosen <code>=D2*0.1</code></dt><dd>$1,200</dd></div>
+          <div><dt>Alternative <code>=B2*5</code></dt><dd>$800</dd></div>
+          <div><dt>Chosen minus alternative</dt><dd>$400</dd></div>
+        </dl>
+        <small>Illustration with Austin at $75 and the percentage rule selected.</small>
+      </div>
+    </section>
+    <section class="frame split rule">
+      <div>
+        <p class="kicker">A test you can run</p><h2>Where it gets things wrong.</h2>
+        <p>Three worksheets show the same numbers. Two contain different contracts. The third is a fixed history. A formula that fits every row can still be a mistake.</p>
+        <p>Open <a href="/Two-Contracts.xlsx" download>Two-Contracts.xlsx</a> in Aftercell, choose Contract B, select the percentage rule and run <strong>Test recovery</strong>. Five fees fail.</p>
+      </div>
+      <div class="measures">
+        <p>Automatic recovery on 211 held-out public workbooks</p>
+        <div><strong>48.4%</strong><span>2,413 of 4,990 proposals passed local edit tests.</span></div>
+        <div><strong>9.5%</strong><span>2,413 of 25,459 original numeric formulas recovered.</span></div>
+        <p>Only 24 workbooks received any proposals. Check the original agreement before relying on a model.</p>
+        <a href="/evidence/">Read the results and limits</a>
+      </div>
+    </section>
+    <section class="resources">
+      <div class="frame split">
+        <div><p class="kicker">Open source · v0.1.0</p><h2>Bring your own file.</h2>
+          <p>Use a quote or a settlement with repeated arithmetic. Paste exact cells, CSV, TSV or saved Excel values. Image reading is experimental. The reader missed a number without flagging it on a clean render. Phone photos are untested.</p>
+          <p>The offline file includes the reader, fonts and calculation engine. No file uploads, accounts or analytics in the app.</p>
+          <div class="actions"><a class="button" href="/app/">Open Aftercell</a><a href="/field-test/">Run the field test</a></div>
+        </div>
+        <div class="downloads">
+          <a href="/Aftercell.html" download>Offline app <span>HTML · 6.1 MB</span></a>
+          <a href="/Aftercell-source.zip" download>Source, tests &amp; methods <span>ZIP · MIT code</span></a>
+          <a href="/Aftercell.bundle" download>Git repository <span>Offline bundle</span></a>
+          <a href="/aftercell-0.1.0.tgz" download>Command line &amp; library <span>Node.js · TGZ</span></a>
+          <a href="/settlement.csv" download>Tour settlement <span>CSV</span></a>
+          <a href="/next-report.csv" download>Next report <span>CSV</span></a>
+          <a href="/SHA256SUMS.txt">Release checksums <span>SHA-256</span></a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="frame"><span>Aftercell · 0.1.0</span><a href="/evidence/#privacy">Privacy &amp; licenses</a></footer>
+</body>
+</html>

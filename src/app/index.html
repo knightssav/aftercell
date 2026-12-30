@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src blob: data:; font-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline' 'wasm-unsafe-eval'; worker-src blob:; base-uri 'none'; form-action 'none'; connect-src 'none';">
+<meta name="description" content="Check a tour settlement or quote. Find which fee rules fit, test a price change and take both possibilities into Excel. Runs locally.">
+<title>Aftercell · Compare settlement formulas</title>
+<link rel="icon" href="data:image/svg+xml,%%ICON%%">
+<style>%%STYLE%%</style>
+</head>
+<body>
+<noscript>Aftercell runs on your device and needs JavaScript. It does not upload your table.</noscript>
+<div class="shell">
+<header class="masthead">
+  <a href="#workbench" class="brand" aria-label="Aftercell workspace">%%MARK%%Aftercell</a>
+  <div class="head-actions">
+    <button class="local" data-action="privacy"><i data-icon="shield"></i> Local only</button>
+    <span aria-hidden="true" class="sep"></span>
+    <button class="guide" data-action="help"><i data-icon="info"></i> How it works</button>
+  </div>
+</header>
+<main>
+  <div class="intro">
+    <div class="pitch"><h1>Same numbers.<br><em>Two payouts.</em></h1>
+    <p>Two venue fees fit this $35,000 tour settlement. At $75 a ticket in Austin, the payouts differ by $400.</p></div>
+    <div class="dropbox" id="dropbox">
+      <div class="drop-symbol"><i data-icon="upload"></i></div>
+      <div class="drop-main">
+        <div class="drop-title">Drop a settlement or quote</div>
+        <div class="formats">Excel, CSV, TSV or a clear table image</div>
+        <div class="action-row"><button data-action="file" class="button primary">Choose file</button>
+          <button class="button light" data-action="paste"><i data-icon="paste"></i>Paste data</button></div>
+      </div>
+    </div>
+  </div>
+  <section id="workbench" aria-label="Spreadsheet workbench" tabindex="-1"></section>
+</main>
+<footer><span>All formulas are inferred. Check them before use.</span><button data-action="about">Aftercell 0.1 · Credits</button></footer>
+</div>
+<div class="drop-veil" hidden id="veil"><div><i data-icon="upload"></i>Drop to open locally</div></div>
+<div role="status" aria-live="polite" id="toast"></div>
+<dialog id="modal" aria-labelledby="modalTitle"></dialog>
+<input hidden id="fileInput" type="file" accept=".csv,.tsv,.txt,.xlsx,.png,.jpg,.jpeg,.webp">
+<script id="sample-data" type="application/json">%%SAMPLES%%</script>
+<script id="second-data" type="text/plain">%%SECOND%%</script>
+<script id="notices" type="text/plain">%%NOTICES%%</script>
+<script id="example-pixels" type="application/octet-stream">%%SAMPLE_IMAGE%%</script>
+<script id="small-pixels" type="application/octet-stream">%%SMALL_IMAGE%%</script>
+<script id="settlement-book" type="application/octet-stream">%%SETTLEMENT_BOOK%%</script>
+<script id="test-workbook" type="application/octet-stream">%%TEST_BOOK%%</script>
+<script id="reader" type="application/octet-stream">%%READER%%</script>
+<script id="wasm" type="application/octet-stream">%%WASM%%</script>
+<script id="language" type="application/octet-stream">%%LANGUAGE%%</script>
+<script>%%APP%%</script>
+</body>
+</html>

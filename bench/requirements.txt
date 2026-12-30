@@ -1,0 +1,5 @@
+# Optional evaluation, integration and example generation dependencies.
+openpyxl==3.1.5
+XlsxWriter==3.2.9
+playwright==1.62.0
+PyMuPDF==1.26.6

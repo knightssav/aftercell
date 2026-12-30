@@ -1,0 +1,72 @@
+{
+  "seed": 40807,
+  "twins": {
+    "tables": 500,
+    "worlds": 1000,
+    "questionFound": 498,
+    "uniqueAnswerMatched": 996,
+    "firstRulePassed": 499,
+    "answerThenEditPassed": 996,
+    "questionAndEditPassed": 994,
+    "firstRuleBoth": 0,
+    "answeredBoth": 497,
+    "snapshotSuggested": 998,
+    "snapshotThenEditPassed": 998
+  },
+  "arithmetic": {
+    "tables": 400,
+    "editedCells": 2400,
+    "correctCells": 2400,
+    "allCorrect": 400
+  },
+  "repairs": {
+    "tables": 300,
+    "offered": 300,
+    "correct": 300,
+    "silentlyAltered": 0,
+    "falseSupport": 0
+  },
+  "controls": {
+    "independent": 300,
+    "anyActivation": 0,
+    "proportional": 300,
+    "proportionalAuto": 0,
+    "correlatedFixed": 300,
+    "correlatedAuto": 300,
+    "rejectedAfterSnapshot": 300
+  },
+  "firstTenMisses": [
+    {
+      "caseId": 220,
+      "mode": 0,
+      "rate": 0.05,
+      "price": 20,
+      "asked": false,
+      "answer": null
+    },
+    {
+      "caseId": 283,
+      "mode": 0,
+      "rate": 0.05,
+      "price": 19,
+      "asked": true,
+      "answer": 0
+    },
+    {
+      "caseId": 283,
+      "mode": 1,
+      "rate": 0.05,
+      "price": 19,
+      "asked": true,
+      "answer": 1
+    },
+    {
+      "caseId": 377,
+      "mode": 0,
+      "rate": 0.05,
+      "price": 20,
+      "asked": false,
+      "answer": null
+    }
+  ]
+}

@@ -1,0 +1,78 @@
+{
+  "name": "aftercell",
+  "version": "0.1.0",
+  "description": "Compare disputed fee rules, reconstruct formulas from table values and test Excel models locally.",
+  "type": "module",
+  "license": "MIT",
+  "engines": {
+    "node": ">=22.14"
+  },
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    },
+    "./core": {
+      "types": "./dist/core/index.d.ts",
+      "import": "./dist/core/index.js"
+    }
+  },
+  "bin": {
+    "aftercell": "./dist/cli.js"
+  },
+  "files": [
+    "dist/cli.js",
+    "dist/index.js",
+    "dist/index.d.ts",
+    "dist/core/*.js",
+    "dist/core/*.d.ts",
+    "dist/io/*.js",
+    "dist/io/*.d.ts",
+    "NOTICE.md",
+    "docs/*.md",
+    "docs/OCR-NOTICES.txt",
+    "docs/*.png",
+    "examples/*.csv",
+    "examples/*.xlsx",
+    "examples/*.png",
+    "bench/*.md",
+    "bench/results/**",
+    "CONTRIBUTING.md"
+  ],
+  "scripts": {
+    "build": "npm run compile && node tools/build.mjs",
+    "compile": "tsc -p tsconfig.json",
+    "check": "tsc -p tsconfig.json --noEmit",
+    "test": "npm run compile && node tests/suite.mjs",
+    "bench": "npm run compile && node bench/synthetic.mjs",
+    "prepack": "npm run compile",
+    "site": "npm run build && node tools/landing.mjs"
+  },
+  "dependencies": {
+    "@xmldom/xmldom": "0.9.12",
+    "fflate": "0.8.4"
+  },
+  "devDependencies": {
+    "@fontsource-variable/manrope": "6.0.0",
+    "@fontsource-variable/newsreader": "6.0.2",
+    "@fontsource/ibm-plex-mono": "6.0.1",
+    "@tesseract.js-data/eng": "1.0.0",
+    "@types/node": "22.20.8",
+    "esbuild": "0.27.7",
+    "tesseract.js-core": "6.1.2",
+    "typescript": "5.9.3"
+  },
+  "keywords": [
+    "excel",
+    "spreadsheet",
+    "program-synthesis",
+    "formula",
+    "ocr",
+    "xlsx",
+    "what-if",
+    "csv"
+  ],
+  "homepage": "https://aftercell-xlsx.vercel.app/"
+}

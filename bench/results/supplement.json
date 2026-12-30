@@ -1,0 +1,187 @@
+{
+  "alignment": {
+    "changedWithCandidates": 17,
+    "compatible": 402,
+    "compatibleWithCandidates": 29,
+    "misaligned": 303,
+    "missingSecond": 5,
+    "newlySupportedGroups": 0,
+    "numericChanges": 215,
+    "sheets": 733,
+    "supportedGroups": 4,
+    "thirdAllMatch": 4,
+    "thirdInformativeGroups": 4,
+    "thirdsAligned": 342,
+    "usable": 710,
+    "withCandidates": 47
+  },
+  "compatible": {
+    "all": {
+      "attempts": 409,
+      "books": 511,
+      "books_with_attempts": 20,
+      "books_with_numeric_formulas": 153,
+      "checks": 1063,
+      "edit_miss": 1,
+      "exceptions": 0,
+      "excluded_empty": 3,
+      "excluded_formulas": 985,
+      "excluded_size": 20,
+      "nonnumeric": 39405,
+      "on_constant": 110,
+      "original": 52909,
+      "passed": 178,
+      "pending": 0,
+      "sheets": 733,
+      "uncached_or_error": 17535,
+      "unverified": 120
+    },
+    "corpora": {
+      "supplement": {
+        "attempts": 409,
+        "checks": 1063,
+        "edit_miss": 1,
+        "exceptions": 0,
+        "excluded_empty": 3,
+        "excluded_formulas": 985,
+        "excluded_size": 20,
+        "nonnumeric": 39405,
+        "on_constant": 110,
+        "original": 52909,
+        "passed": 178,
+        "pending": 0,
+        "sheets": 733,
+        "uncached_or_error": 17535,
+        "unverified": 120
+      }
+    },
+    "policy": "compatible",
+    "predictions_sha256": "18692ab0cbd47d45d7b96d8829b8f9345e2e8321a8d4a00edcd47c160de39c09",
+    "split": "pairs"
+  },
+  "new": {
+    "all": {
+      "attempts": 0,
+      "books": 511,
+      "books_with_attempts": 0,
+      "books_with_numeric_formulas": 153,
+      "exceptions": 0,
+      "excluded_empty": 3,
+      "excluded_formulas": 985,
+      "excluded_size": 20,
+      "nonnumeric": 39405,
+      "original": 52909,
+      "pending": 0,
+      "sheets": 733,
+      "uncached_or_error": 17535
+    },
+    "corpora": {
+      "supplement": {
+        "attempts": 0,
+        "exceptions": 0,
+        "excluded_empty": 3,
+        "excluded_formulas": 985,
+        "excluded_size": 20,
+        "nonnumeric": 39405,
+        "original": 52909,
+        "pending": 0,
+        "sheets": 733,
+        "uncached_or_error": 17535
+      }
+    },
+    "policy": "new",
+    "predictions_sha256": "0bb11da5bd8d2fc6b717f3f3b518e0956a03041dc26da823954912ca442a2316",
+    "split": "pairs"
+  },
+  "original": {
+    "all": {
+      "attempts": 818,
+      "books": 511,
+      "books_with_attempts": 31,
+      "books_with_numeric_formulas": 153,
+      "checks": 1985,
+      "edit_miss": 147,
+      "exceptions": 12,
+      "excluded_empty": 3,
+      "excluded_formulas": 985,
+      "excluded_size": 20,
+      "nonnumeric": 39405,
+      "on_constant": 276,
+      "original": 52909,
+      "passed": 241,
+      "pending": 1303,
+      "sheets": 733,
+      "uncached_or_error": 17535,
+      "unverified": 154
+    },
+    "corpora": {
+      "supplement": {
+        "attempts": 818,
+        "checks": 1985,
+        "edit_miss": 147,
+        "exceptions": 12,
+        "excluded_empty": 3,
+        "excluded_formulas": 985,
+        "excluded_size": 20,
+        "nonnumeric": 39405,
+        "on_constant": 276,
+        "original": 52909,
+        "passed": 241,
+        "pending": 1303,
+        "sheets": 733,
+        "uncached_or_error": 17535,
+        "unverified": 154
+      }
+    },
+    "policy": "original",
+    "predictions_sha256": "1fcdd44130d675d67ad71cc8522a6f12df105a07da36e159b0074395c911f79e",
+    "split": "pairs"
+  },
+  "preparation": {
+    "books_remaining": 511,
+    "duplicate_grid_tasks": 1,
+    "first_sheets": 733,
+    "macro_files_skipped": 3,
+    "missing_xlsx": 1,
+    "public_ids": 913,
+    "shared_ids": 400
+  },
+  "supported": {
+    "all": {
+      "attempts": 30,
+      "books": 511,
+      "books_with_attempts": 4,
+      "books_with_numeric_formulas": 153,
+      "checks": 212,
+      "exceptions": 0,
+      "excluded_empty": 3,
+      "excluded_formulas": 985,
+      "excluded_size": 20,
+      "nonnumeric": 39405,
+      "original": 52909,
+      "passed": 30,
+      "pending": 0,
+      "sheets": 733,
+      "uncached_or_error": 17535
+    },
+    "corpora": {
+      "supplement": {
+        "attempts": 30,
+        "checks": 212,
+        "exceptions": 0,
+        "excluded_empty": 3,
+        "excluded_formulas": 985,
+        "excluded_size": 20,
+        "nonnumeric": 39405,
+        "original": 52909,
+        "passed": 30,
+        "pending": 0,
+        "sheets": 733,
+        "uncached_or_error": 17535
+      }
+    },
+    "policy": "supported",
+    "predictions_sha256": "85bbbb28c3015fbcc99b747556dd5231531e293e2c00c4f4e1e5cc8398608870",
+    "split": "pairs"
+  }
+}

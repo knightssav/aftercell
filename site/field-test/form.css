@@ -1,0 +1,18 @@
+fieldset{border:0;padding:0;margin:1.5rem 0}
+legend,label[for]{font-weight:760;line-height:1.5}
+legend{padding:0}
+label{display:inline-flex;align-items:flex-start;gap:.63rem;padding:.65rem 1.25rem .5rem 0;cursor:pointer}
+#outcome label,.confirm{display:flex}
+.confirm{margin-block:1rem}
+input[type=radio],input[type=checkbox]{accent-color:var(--green);width:1.2rem;height:1.2rem;margin:.19rem 0 0;flex-shrink:0}
+input[type=file]{max-width:100%;margin-top:.8rem}
+input::file-selector-button{border-radius:5px;padding:.55rem .8rem;background:white;font:inherit;color:var(--green);border:1px solid var(--green);font-weight:700;cursor:pointer}
+button:disabled,.button:disabled{opacity:.55;cursor:default}
+#warning,.problem{color:#8f3227;font-weight:730}
+#timed,#check,#warning:not(:empty){margin-top:1rem}
+textarea{display:block;background:white;resize:none;width:100%;font:1rem/1.5 var(--mono);padding:.75rem;border:1px solid var(--soft);border-radius:5px;margin:.4rem 0 1rem;tab-size:3}
+#legend{margin-top:.85rem}
+#report p{margin-top:1rem}
+#legend div{padding:.4rem 0}
+#receipt input{font-size:.94rem}
+section h2[tabindex]:focus{outline:none}

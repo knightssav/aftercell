@@ -1,0 +1,15 @@
+{
+  "source": "notes5CMISB200SP04H2KEY.xml",
+  "sheet": 3,
+  "rows": 500,
+  "selection": "post-hoc positive case",
+  "calc": "LibreOfficeDev 26.8.0.0.alpha0 2c87e51eeaa2b413ff4ae097b2705eea1995d8e5",
+  "counts": {
+    "edited_inputs": 1500,
+    "formula_pairs": 1500,
+    "matched": 1500,
+    "changed_reference_outputs": 1500,
+    "source_numbers_unchanged": 3000
+  },
+  "differences": []
+}

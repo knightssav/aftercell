@@ -1,0 +1,56 @@
+{
+  "seed": 120512,
+  "twins": {
+    "tables": 500,
+    "worlds": 1000,
+    "questionFound": 498,
+    "uniqueAnswerMatched": 996,
+    "firstRulePassed": 500,
+    "answerThenEditPassed": 998,
+    "questionAndEditPassed": 996,
+    "firstRuleBoth": 0,
+    "answeredBoth": 498,
+    "snapshotSuggested": 998,
+    "snapshotThenEditPassed": 998
+  },
+  "arithmetic": {
+    "tables": 400,
+    "editedCells": 2400,
+    "correctCells": 2400,
+    "allCorrect": 400
+  },
+  "repairs": {
+    "tables": 300,
+    "offered": 300,
+    "correct": 300,
+    "silentlyAltered": 0,
+    "falseSupport": 0
+  },
+  "controls": {
+    "independent": 300,
+    "anyActivation": 0,
+    "proportional": 300,
+    "proportionalAuto": 1,
+    "correlatedFixed": 300,
+    "correlatedAuto": 300,
+    "rejectedAfterSnapshot": 300
+  },
+  "firstTenMisses": [
+    {
+      "caseId": 159,
+      "mode": 0,
+      "rate": 0.05,
+      "price": 20,
+      "asked": false,
+      "answer": null
+    },
+    {
+      "caseId": 460,
+      "mode": 0,
+      "rate": 0.05,
+      "price": 20,
+      "asked": false,
+      "answer": null
+    }
+  ]
+}

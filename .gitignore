@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.web/
+.env*
+.DS_Store
+*.tmp
+*.log
+__pycache__/
+bench/data/
+bench/runs/
+scratch/
+.venv/
+
+.release/

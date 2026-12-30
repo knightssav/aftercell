@@ -1,0 +1,218 @@
+[
+  {
+    "file": "00-box-office.json",
+    "font": "Liberation Sans",
+    "size": 18,
+    "dpr": 1.5,
+    "exactShape": true,
+    "flags": 0,
+    "suggestions": [],
+    "cells": 49,
+    "numeric": 35,
+    "missed": 0,
+    "missedUnflagged": 0,
+    "suggestedRight": 0,
+    "suggestedWrong": 0,
+    "errors": [],
+    "found": [
+      15,
+      1
+    ],
+    "reference": [
+      15,
+      1
+    ]
+  },
+  {
+    "file": "01-box-office.json",
+    "font": "Liberation Sans",
+    "size": 14,
+    "dpr": 1,
+    "exactShape": true,
+    "flags": 0,
+    "suggestions": [],
+    "cells": 49,
+    "numeric": 35,
+    "missed": 0,
+    "missedUnflagged": 0,
+    "suggestedRight": 0,
+    "suggestedWrong": 0,
+    "errors": [],
+    "found": [
+      15,
+      1
+    ],
+    "reference": [
+      15,
+      1
+    ]
+  },
+  {
+    "file": "02-box-office.json",
+    "font": "DejaVu Sans",
+    "size": 16,
+    "dpr": 1,
+    "exactShape": true,
+    "flags": 0,
+    "suggestions": [],
+    "cells": 49,
+    "numeric": 35,
+    "missed": 0,
+    "missedUnflagged": 0,
+    "suggestedRight": 0,
+    "suggestedWrong": 0,
+    "errors": [],
+    "found": [
+      15,
+      1
+    ],
+    "reference": [
+      15,
+      1
+    ]
+  },
+  {
+    "file": "03-box-office.json",
+    "font": "Open Sans",
+    "size": 15,
+    "dpr": 2,
+    "exactShape": true,
+    "flags": 0,
+    "suggestions": [],
+    "cells": 49,
+    "numeric": 35,
+    "missed": 0,
+    "missedUnflagged": 0,
+    "suggestedRight": 0,
+    "suggestedWrong": 0,
+    "errors": [],
+    "found": [
+      15,
+      1
+    ],
+    "reference": [
+      15,
+      1
+    ]
+  },
+  {
+    "file": "04-order-book.json",
+    "font": "Liberation Sans",
+    "size": 16,
+    "dpr": 1.5,
+    "exactShape": true,
+    "flags": 0,
+    "suggestions": [],
+    "cells": 42,
+    "numeric": 28,
+    "missed": 0,
+    "missedUnflagged": 0,
+    "suggestedRight": 0,
+    "suggestedWrong": 0,
+    "errors": [],
+    "found": [
+      13,
+      0
+    ],
+    "reference": [
+      13,
+      0
+    ]
+  },
+  {
+    "file": "05-order-book.json",
+    "font": "DejaVu Sans Mono",
+    "size": 16,
+    "dpr": 1.25,
+    "exactShape": true,
+    "flags": 0,
+    "suggestions": [],
+    "cells": 42,
+    "numeric": 28,
+    "missed": 0,
+    "missedUnflagged": 0,
+    "suggestedRight": 0,
+    "suggestedWrong": 0,
+    "errors": [],
+    "found": [
+      13,
+      0
+    ],
+    "reference": [
+      13,
+      0
+    ]
+  },
+  {
+    "file": "06-order-book.json",
+    "font": "Liberation Serif",
+    "size": 18,
+    "dpr": 2,
+    "exactShape": true,
+    "flags": 0,
+    "suggestions": [],
+    "cells": 42,
+    "numeric": 28,
+    "missed": 0,
+    "missedUnflagged": 0,
+    "suggestedRight": 0,
+    "suggestedWrong": 0,
+    "errors": [],
+    "found": [
+      13,
+      0
+    ],
+    "reference": [
+      13,
+      0
+    ]
+  },
+  {
+    "file": "07-one-mismatch.json",
+    "font": "Liberation Sans",
+    "size": 18,
+    "dpr": 1,
+    "exactShape": true,
+    "flags": 0,
+    "suggestions": [],
+    "cells": 28,
+    "numeric": 17,
+    "missed": 0,
+    "missedUnflagged": 0,
+    "suggestedRight": 0,
+    "suggestedWrong": 0,
+    "errors": [],
+    "found": [
+      5,
+      0
+    ],
+    "reference": [
+      5,
+      0
+    ]
+  },
+  {
+    "file": "08-one-mismatch.json",
+    "font": "Open Sans",
+    "size": 15,
+    "dpr": 1.5,
+    "exactShape": true,
+    "flags": 0,
+    "suggestions": [],
+    "cells": 28,
+    "numeric": 17,
+    "missed": 0,
+    "missedUnflagged": 0,
+    "suggestedRight": 0,
+    "suggestedWrong": 0,
+    "errors": [],
+    "found": [
+      5,
+      0
+    ],
+    "reference": [
+      5,
+      0
+    ]
+  }
+]

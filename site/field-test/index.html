@@ -1,0 +1,86 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="robots" content="noindex">
+  <title>Aftercell · Two-file field test</title>
+  <meta name="description" content="Try a settlement and one messy file of your own. Generate a local counts-only response without uploading either file.">
+  <link rel="icon" href="/mark.svg">
+  <link rel="stylesheet" href="/main.css">
+  <link rel="stylesheet" href="/field-test/form.css">
+  <script defer src="/field-test/report.js"></script>
+</head>
+<body>
+<header class="frame top"><a class="logo" href="/"><img alt="" src="/mark.svg" width="35" height="35">Aftercell</a><span>Field test · 0.1.0</span></header>
+<main class="reading">
+  <p class="kicker">First 48 hours</p>
+  <h1>Two files. No coaching.</h1>
+  <p>Try the tour settlement and a messy file you already work with. Failures matter as much as successes. Return only numbers.</p>
+  <noscript><p>JavaScript is required for the local timer and counts form.</p></noscript>
+  <section id="before">
+    <h2>Pick your file before starting</h2>
+    <p>Choose one quote, settlement or report you have permission to use. Decide which sheet you would normally open. Keep the original layout and stick with it even if the import fails.</p>
+    <p>Run both tasks yourself in this session. No walkthrough, coaching or practice run. Don’t send the file, a screenshot, formulas, links or identifying details to anyone.</p>
+    <p>The app processes files in your browser. This page has no submission endpoint. You can review and copy the counts at the end.</p>
+    <label class="confirm"><input type="checkbox" id="ready"> I have chosen my own file and sheet.</label>
+    <button class="button" id="begin" type="button" disabled>Show my tasks</button>
+  </section>
+  <section id="demo" hidden>
+    <h2 tabindex="-1">The tour settlement</h2>
+    <p>Use the built-in tour settlement. Explain aloud why changing Austin’s ticket price to $75 could change the tour payout in two different ways. Export one Excel workbook that lets someone else compare the outcomes.</p>
+    <p>Start the timer when you’re ready. Aftercell opens in another tab. Return here and stop the timer when you finish or get stuck. The time target is two minutes.</p>
+    <div class="actions"><a href="/app/" class="button" id="start" target="_blank" rel="noopener">Start demo in a new tab</a>
+      <button type="button" id="stop" class="button secondary" disabled>Stop timer</button>
+    </div>
+    <p id="timed" role="status"></p>
+  </section>
+  <section hidden id="real">
+    <h2 tabindex="-1">Now use your own file</h2>
+    <p>In Aftercell, try the file you picked earlier without help. Use the first result before changing its contents or answering a rule question. This task has no time limit within the same 48 hours.</p>
+    <p>When you finish, get the numbers from <strong>Source → First-pass counts → Save counts only</strong>. If that doesn’t work, record a blocked run here. No substitute file.</p>
+    <p><a target="_blank" rel="noopener" href="/app/">Open a fresh copy of Aftercell</a></p>
+    <fieldset id="outcome">
+      <legend>What happened on your own file?</legend>
+      <label><input name="opened" type="radio" value="1"> I got a counts report, even if there were no proposals.</label>
+      <label><input name="opened" type="radio" value="0"> I tried the file but couldn’t get a report.</label>
+    </fieldset>
+    <div id="receipt" hidden class="box">
+      <label for="json">Read Aftercell-score.json locally</label>
+      <p class="footnote">Choose only the small counts report. Never select a workbook here.</p>
+      <input id="json" type="file" accept=".json,application/json">
+      <p id="check" role="status"></p>
+    </div>
+  </section>
+  <section hidden id="finish">
+    <h2 tabindex="-1">Score the session</h2>
+    <p>Choose an answer for each item. This is a self-report. No reviewer has seen your workbook or heard your explanation.</p>
+    <fieldset><legend>Did your explanation distinguish a percentage of sales from a fee per ticket and identify the $400 difference?</legend>
+      <label><input name="explained" type="radio" value="1"> Yes</label><label><input name="explained" type="radio" value="0"> No</label>
+    </fieldset>
+    <fieldset><legend>Did you export an Excel file with both live payout models from the app?</legend>
+      <label><input name="exported" type="radio" value="1"> Yes</label><label><input name="exported" type="radio" value="0"> No</label>
+    </fieldset>
+    <fieldset><legend>Did someone coach you or did you use a walkthrough on either task?</legend>
+      <label><input name="coached" type="radio" value="1"> Yes</label><label><input name="coached" type="radio" value="0"> No</label>
+    </fieldset>
+    <fieldset><legend>At any point, did you treat a suggested or chosen rule as proof of the actual agreement?</legend>
+      <label><input name="mistaken" type="radio" value="1"> Yes</label><label><input name="mistaken" type="radio" value="0"> No</label>
+    </fieldset>
+    <fieldset id="usefulness"><legend>On your own file, did the app give you a calculation or a question worth checking?</legend>
+      <label><input name="useful" type="radio" value="1"> Yes</label><label><input name="useful" type="radio" value="0"> No</label>
+    </fieldset>
+    <button id="make" type="button" class="button">Prepare counts</button>
+    <p id="warning" role="alert"></p>
+    <div hidden id="report" class="box">
+      <label for="code">Your counts-only row</label>
+      <textarea id="code" rows="3" readonly spellcheck="false"></textarea>
+      <details><summary>Inspect every count</summary><dl id="legend"></dl></details>
+      <p>Review these numbers. If you’re comfortable sharing them, return this row only to the person who invited you. Your file and the report stay on your device.</p>
+      <div class="actions"><button class="button" id="copy" type="button">Copy numbers</button><span role="status" id="copied"></span></div>
+    </div>
+  </section>
+</main>
+<footer class="frame"><span>Aftercell · Local counts only</span><a href="/evidence/#privacy">Privacy</a></footer>
+</body>
+</html>

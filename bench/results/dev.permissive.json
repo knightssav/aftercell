@@ -1,0 +1,2138 @@
+{
+  "all": {
+    "attempts": 40882,
+    "books": 211,
+    "books_with_attempts": 69,
+    "books_with_numeric_formulas": 75,
+    "checks": 91304,
+    "edit_miss": 3513,
+    "exceptions": 1278,
+    "excluded_empty": 3,
+    "excluded_formulas": 0,
+    "excluded_size": 4,
+    "nonnumeric": 13785,
+    "on_constant": 18429,
+    "original": 45054,
+    "passed": 17267,
+    "pending": 0,
+    "sheets": 372,
+    "uncached_or_error": 4903,
+    "unverified": 1673
+  },
+  "corpora": {
+    "euses": {
+      "attempts": 31073,
+      "checks": 89152,
+      "edit_miss": 3440,
+      "exceptions": 304,
+      "excluded_empty": 1,
+      "excluded_formulas": 0,
+      "nonnumeric": 2618,
+      "on_constant": 10146,
+      "original": 34529,
+      "passed": 16921,
+      "pending": 0,
+      "sheets": 90,
+      "uncached_or_error": 3394,
+      "unverified": 566
+    },
+    "verified": {
+      "attempts": 9809,
+      "checks": 2152,
+      "edit_miss": 73,
+      "exceptions": 974,
+      "excluded_empty": 2,
+      "excluded_formulas": 0,
+      "excluded_size": 4,
+      "nonnumeric": 11167,
+      "on_constant": 8283,
+      "original": 10525,
+      "passed": 346,
+      "pending": 0,
+      "sheets": 282,
+      "uncached_or_error": 1509,
+      "unverified": 1107
+    }
+  },
+  "policy": "permissive",
+  "predictions_sha256": "96efd60057822cc7641bfc98bbf988e20e556ed3af14da14ceaf7b09736120b3",
+  "split": "dev",
+  "workbooks": {
+    "euses/02rise.xml": {
+      "attempts": 10792,
+      "checks": 43267,
+      "edit_miss": 59,
+      "exceptions": 108,
+      "excluded_empty": 1,
+      "excluded_formulas": 0,
+      "nonnumeric": 0,
+      "on_constant": 1171,
+      "original": 10316,
+      "passed": 9562,
+      "pending": 0,
+      "sheets": 4,
+      "uncached_or_error": 0
+    },
+    "euses/2002Qvols.xml": {
+      "attempts": 2250,
+      "checks": 8204,
+      "edit_miss": 344,
+      "exceptions": 1,
+      "nonnumeric": 0,
+      "on_constant": 146,
+      "original": 2184,
+      "passed": 1760,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "euses/2004_PUBLIC_BUGS_INVENTORY.xml": {
+      "attempts": 10349,
+      "checks": 2322,
+      "edit_miss": 2322,
+      "exceptions": 76,
+      "nonnumeric": 0,
+      "on_constant": 8027,
+      "original": 4494,
+      "pending": 0,
+      "sheets": 3,
+      "uncached_or_error": 1
+    },
+    "euses/EducAge25.xml": {
+      "attempts": 102,
+      "checks": 662,
+      "edit_miss": 32,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 1470,
+      "passed": 70,
+      "pending": 0,
+      "sheets": 2,
+      "uncached_or_error": 0
+    },
+    "euses/MRP_Excel.xml": {
+      "attempts": 199,
+      "checks": 432,
+      "exceptions": 39,
+      "nonnumeric": 700,
+      "on_constant": 86,
+      "original": 1151,
+      "passed": 108,
+      "pending": 0,
+      "sheets": 16,
+      "uncached_or_error": 2961,
+      "unverified": 5
+    },
+    "euses/Time.xml": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 1820,
+      "original": 2319,
+      "pending": 0,
+      "sheets": 16,
+      "uncached_or_error": 59
+    },
+    "euses/WasteCalendarCalculat#A843B.xml": {
+      "attempts": 1295,
+      "checks": 3840,
+      "edit_miss": 212,
+      "exceptions": 22,
+      "nonnumeric": 0,
+      "on_constant": 483,
+      "original": 843,
+      "passed": 402,
+      "pending": 0,
+      "sheets": 2,
+      "uncached_or_error": 0,
+      "unverified": 198
+    },
+    "euses/financial-model-spreadsheet.xml": {
+      "attempts": 1446,
+      "checks": 4279,
+      "edit_miss": 259,
+      "exceptions": 17,
+      "nonnumeric": 27,
+      "on_constant": 118,
+      "original": 2910,
+      "passed": 816,
+      "pending": 0,
+      "sheets": 19,
+      "uncached_or_error": 178,
+      "unverified": 253
+    },
+    "euses/funding.xml": {
+      "attempts": 273,
+      "checks": 492,
+      "edit_miss": 141,
+      "exceptions": 19,
+      "nonnumeric": 20,
+      "on_constant": 68,
+      "original": 1438,
+      "passed": 64,
+      "pending": 0,
+      "sheets": 13,
+      "uncached_or_error": 178
+    },
+    "euses/iste-cs-2003-modeling-sim.xml": {
+      "attempts": 133,
+      "checks": 1408,
+      "edit_miss": 17,
+      "exceptions": 3,
+      "nonnumeric": 1,
+      "on_constant": 9,
+      "original": 1989,
+      "passed": 107,
+      "pending": 0,
+      "sheets": 8,
+      "uncached_or_error": 1
+    },
+    "euses/ny_emit99.xml": {
+      "attempts": 4083,
+      "checks": 24192,
+      "exceptions": 13,
+      "nonnumeric": 0,
+      "original": 4352,
+      "passed": 4032,
+      "pending": 0,
+      "sheets": 2,
+      "uncached_or_error": 0,
+      "unverified": 51
+    },
+    "euses/v1tmp.xml": {
+      "attempts": 151,
+      "checks": 54,
+      "edit_miss": 54,
+      "exceptions": 6,
+      "nonnumeric": 50,
+      "on_constant": 38,
+      "original": 1063,
+      "pending": 0,
+      "sheets": 4,
+      "uncached_or_error": 16,
+      "unverified": 59
+    },
+    "verified/10747": {
+      "attempts": 23,
+      "checks": 44,
+      "edit_miss": 8,
+      "exceptions": 10,
+      "nonnumeric": 0,
+      "on_constant": 3,
+      "original": 25,
+      "passed": 12,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/11276": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 29,
+      "original": 4,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/118-50": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/11842": {
+      "attempts": 119,
+      "checks": 0,
+      "exceptions": 9,
+      "nonnumeric": 120,
+      "original": 4544,
+      "pending": 0,
+      "sheets": 13,
+      "uncached_or_error": 0,
+      "unverified": 119
+    },
+    "verified/12307": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/130-9": {
+      "attempts": 5,
+      "checks": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "on_constant": 5,
+      "original": 0,
+      "pending": 0,
+      "sheets": 3,
+      "uncached_or_error": 0
+    },
+    "verified/142-12": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/146-49": {
+      "excluded_formulas": 0,
+      "excluded_size": 1,
+      "sheets": 1
+    },
+    "verified/15380": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/157-4": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/165-23": {
+      "attempts": 406,
+      "checks": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "on_constant": 406,
+      "original": 0,
+      "pending": 0,
+      "sheets": 3,
+      "uncached_or_error": 0
+    },
+    "verified/16511": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/168-17": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 2,
+      "uncached_or_error": 0
+    },
+    "verified/17111": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 10,
+      "pending": 0,
+      "sheets": 2,
+      "uncached_or_error": 0
+    },
+    "verified/188-39": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 2,
+      "uncached_or_error": 0
+    },
+    "verified/18935": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/203-15": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 2,
+      "uncached_or_error": 0
+    },
+    "verified/227-40": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/23-24": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/236-22": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/24-23": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/254-34": {
+      "attempts": 0,
+      "exceptions": 0,
+      "excluded_empty": 1,
+      "excluded_formulas": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 3,
+      "uncached_or_error": 0
+    },
+    "verified/262-17": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 2,
+      "uncached_or_error": 0
+    },
+    "verified/263-1": {
+      "attempts": 166,
+      "checks": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "on_constant": 166,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/267-18": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 2,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/267-21": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 3,
+      "uncached_or_error": 0
+    },
+    "verified/269-43": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/280-17": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/290-27": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/297-42": {
+      "attempts": 1387,
+      "checks": 0,
+      "exceptions": 192,
+      "nonnumeric": 0,
+      "on_constant": 1387,
+      "original": 0,
+      "pending": 0,
+      "sheets": 5,
+      "uncached_or_error": 0
+    },
+    "verified/3002": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/302-1": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 5,
+      "uncached_or_error": 0
+    },
+    "verified/304-35": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/31202": {
+      "attempts": 146,
+      "checks": 0,
+      "exceptions": 42,
+      "nonnumeric": 46,
+      "on_constant": 113,
+      "original": 150,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0,
+      "unverified": 33
+    },
+    "verified/31628": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/31746": {
+      "attempts": 46,
+      "checks": 481,
+      "exceptions": 7,
+      "nonnumeric": 0,
+      "on_constant": 33,
+      "original": 26,
+      "passed": 13,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/31915": {
+      "attempts": 34,
+      "checks": 0,
+      "exceptions": 1,
+      "nonnumeric": 0,
+      "on_constant": 34,
+      "original": 0,
+      "pending": 0,
+      "sheets": 2,
+      "uncached_or_error": 0
+    },
+    "verified/32093": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 14,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/32255": {
+      "attempts": 25,
+      "checks": 0,
+      "exceptions": 3,
+      "nonnumeric": 0,
+      "on_constant": 1,
+      "original": 48,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0,
+      "unverified": 24
+    },
+    "verified/32562": {
+      "attempts": 24,
+      "checks": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "on_constant": 12,
+      "original": 20,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0,
+      "unverified": 12
+    },
+    "verified/32789": {
+      "attempts": 8,
+      "checks": 0,
+      "exceptions": 0,
+      "nonnumeric": 46,
+      "on_constant": 8,
+      "original": 5,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/32902": {
+      "attempts": 5,
+      "checks": 19,
+      "edit_miss": 1,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 9,
+      "passed": 4,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/33157": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 8,
+      "original": 17,
+      "pending": 0,
+      "sheets": 2,
+      "uncached_or_error": 0
+    },
+    "verified/33722": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/34033": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/3413": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/34210": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/343-20": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 2,
+      "uncached_or_error": 0
+    },
+    "verified/353-29": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/353-6": {
+      "attempts": 12,
+      "checks": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "on_constant": 12,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/35742": {
+      "attempts": 2,
+      "checks": 0,
+      "exceptions": 0,
+      "nonnumeric": 2151,
+      "on_constant": 2,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/35747": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/36097": {
+      "attempts": 13,
+      "checks": 50,
+      "exceptions": 1,
+      "nonnumeric": 0,
+      "on_constant": 3,
+      "original": 10,
+      "passed": 10,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/37378": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/374-18": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/37456": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 4,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/37554": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 2,
+      "original": 36,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/382-10": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 1
+    },
+    "verified/38462": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/387-16": {
+      "attempts": 2,
+      "checks": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "on_constant": 2,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 2
+    },
+    "verified/38823": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/38969": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/38985": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/39046": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/3911": {
+      "attempts": 14,
+      "checks": 53,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "on_constant": 4,
+      "original": 12,
+      "passed": 10,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/39515": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 12,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/398-14": {
+      "attempts": 9,
+      "checks": 28,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "on_constant": 2,
+      "original": 7,
+      "passed": 7,
+      "pending": 0,
+      "sheets": 5,
+      "uncached_or_error": 0
+    },
+    "verified/402-43": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/40478": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/40757": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/408-39": {
+      "attempts": 5,
+      "checks": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "on_constant": 5,
+      "original": 0,
+      "pending": 0,
+      "sheets": 2,
+      "uncached_or_error": 0
+    },
+    "verified/40892": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/409-45": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 2,
+      "uncached_or_error": 0
+    },
+    "verified/40959": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 6,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/41-47": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 4,
+      "uncached_or_error": 3
+    },
+    "verified/41410": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/41420": {
+      "attempts": 2,
+      "checks": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "on_constant": 2,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/416-15": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/41601": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 3,
+      "pending": 0,
+      "sheets": 7,
+      "uncached_or_error": 0
+    },
+    "verified/41969": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 1,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/42181": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 5,
+      "original": 15,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/423-16": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 2,
+      "uncached_or_error": 2
+    },
+    "verified/42515": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 15,
+      "original": 15,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/42902": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/43213": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/433-47": {
+      "attempts": 51,
+      "checks": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "on_constant": 51,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/43589": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/43657": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 34,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/438-18": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 2,
+      "uncached_or_error": 0
+    },
+    "verified/44296": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 2,
+      "uncached_or_error": 0
+    },
+    "verified/44389": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 6,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/45372": {
+      "attempts": 2,
+      "checks": 16,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 3,
+      "passed": 2,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/455-35": {
+      "excluded_formulas": 0,
+      "excluded_size": 1,
+      "sheets": 1
+    },
+    "verified/45635": {
+      "attempts": 2,
+      "checks": 0,
+      "exceptions": 1,
+      "nonnumeric": 0,
+      "on_constant": 2,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/45707": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 67,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/45738": {
+      "attempts": 555,
+      "checks": 0,
+      "exceptions": 27,
+      "nonnumeric": 0,
+      "on_constant": 20,
+      "original": 960,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0,
+      "unverified": 535
+    },
+    "verified/45896": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 54,
+      "original": 36,
+      "pending": 0,
+      "sheets": 2,
+      "uncached_or_error": 0
+    },
+    "verified/45937": {
+      "attempts": 10,
+      "checks": 0,
+      "exceptions": 4,
+      "nonnumeric": 3,
+      "on_constant": 10,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/463-17": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/46897": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/469-9": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/4714": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/472-15": {
+      "attempts": 2,
+      "checks": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "on_constant": 2,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/47827": {
+      "attempts": 83,
+      "checks": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "on_constant": 83,
+      "original": 0,
+      "pending": 0,
+      "sheets": 2,
+      "uncached_or_error": 0
+    },
+    "verified/48080": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 2,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/48365": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 2,
+      "uncached_or_error": 0
+    },
+    "verified/48620": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 6,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/48745": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/48924": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 2,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/48969": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/48982": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 1,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/49036": {
+      "attempts": 15,
+      "checks": 0,
+      "exceptions": 0,
+      "nonnumeric": 72,
+      "original": 22,
+      "pending": 0,
+      "sheets": 3,
+      "uncached_or_error": 0,
+      "unverified": 15
+    },
+    "verified/49196": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 92,
+      "original": 46,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/49237": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 15,
+      "original": 3,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 1
+    },
+    "verified/493-18": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/493-5": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 9
+    },
+    "verified/496-15": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/496-34": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/49667": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/49801": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 2,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/50051": {
+      "attempts": 368,
+      "checks": 1288,
+      "edit_miss": 18,
+      "exceptions": 27,
+      "nonnumeric": 5137,
+      "on_constant": 12,
+      "original": 3029,
+      "passed": 254,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0,
+      "unverified": 84
+    },
+    "verified/50193": {
+      "attempts": 3548,
+      "checks": 0,
+      "exceptions": 211,
+      "nonnumeric": 1565,
+      "on_constant": 3430,
+      "original": 287,
+      "pending": 0,
+      "sheets": 2,
+      "uncached_or_error": 64,
+      "unverified": 118
+    },
+    "verified/50250": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/50486": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/50521": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/50796": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/50811": {
+      "attempts": 40,
+      "checks": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "on_constant": 40,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/50952": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/50971": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 12,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/51-12": {
+      "attempts": 2,
+      "checks": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "on_constant": 2,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/51090": {
+      "attempts": 53,
+      "checks": 0,
+      "exceptions": 21,
+      "nonnumeric": 0,
+      "on_constant": 53,
+      "original": 132,
+      "pending": 0,
+      "sheets": 3,
+      "uncached_or_error": 0
+    },
+    "verified/51289": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/51359": {
+      "attempts": 36,
+      "checks": 0,
+      "exceptions": 5,
+      "nonnumeric": 0,
+      "on_constant": 36,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/51431": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/51680": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/52050": {
+      "attempts": 6,
+      "checks": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "on_constant": 6,
+      "original": 1,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/524-31": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 32,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 74
+    },
+    "verified/52541": {
+      "attempts": 10,
+      "checks": 0,
+      "exceptions": 0,
+      "nonnumeric": 5,
+      "original": 15,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0,
+      "unverified": 10
+    },
+    "verified/52964": {
+      "attempts": 11,
+      "checks": 11,
+      "edit_miss": 11,
+      "exceptions": 3,
+      "nonnumeric": 55,
+      "original": 71,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/531-18": {
+      "attempts": 409,
+      "checks": 0,
+      "exceptions": 62,
+      "nonnumeric": 0,
+      "on_constant": 409,
+      "original": 0,
+      "pending": 0,
+      "sheets": 2,
+      "uncached_or_error": 0
+    },
+    "verified/53167": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/534-26": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 2,
+      "uncached_or_error": 0
+    },
+    "verified/53449": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/53994": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 2,
+      "original": 14,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/54085": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/54144": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 2,
+      "uncached_or_error": 0
+    },
+    "verified/54196": {
+      "excluded_formulas": 0,
+      "excluded_size": 2,
+      "sheets": 2
+    },
+    "verified/54474": {
+      "attempts": 10,
+      "checks": 24,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "on_constant": 4,
+      "original": 8,
+      "passed": 6,
+      "pending": 0,
+      "sheets": 2,
+      "uncached_or_error": 0
+    },
+    "verified/54590": {
+      "attempts": 43,
+      "checks": 1,
+      "edit_miss": 1,
+      "exceptions": 0,
+      "nonnumeric": 251,
+      "on_constant": 14,
+      "original": 155,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 1242,
+      "unverified": 28
+    },
+    "verified/54638": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 150,
+      "original": 0,
+      "pending": 0,
+      "sheets": 2,
+      "uncached_or_error": 0
+    },
+    "verified/54667": {
+      "attempts": 2,
+      "checks": 0,
+      "exceptions": 0,
+      "nonnumeric": 219,
+      "on_constant": 2,
+      "original": 4,
+      "pending": 0,
+      "sheets": 2,
+      "uncached_or_error": 0
+    },
+    "verified/54675": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 1,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/547-18": {
+      "attempts": 0,
+      "exceptions": 0,
+      "excluded_empty": 1,
+      "excluded_formulas": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 2,
+      "uncached_or_error": 0
+    },
+    "verified/54717": {
+      "attempts": 15,
+      "checks": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "on_constant": 15,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/55049": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 2,
+      "uncached_or_error": 21
+    },
+    "verified/55421": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/55427": {
+      "attempts": 1669,
+      "checks": 0,
+      "exceptions": 313,
+      "nonnumeric": 0,
+      "on_constant": 1669,
+      "original": 0,
+      "pending": 0,
+      "sheets": 3,
+      "uncached_or_error": 12
+    },
+    "verified/55468": {
+      "attempts": 4,
+      "checks": 0,
+      "exceptions": 1,
+      "nonnumeric": 0,
+      "on_constant": 4,
+      "original": 15,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/55708": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/55965": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 2,
+      "uncached_or_error": 0
+    },
+    "verified/55977": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 14,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/56274": {
+      "attempts": 10,
+      "checks": 0,
+      "exceptions": 2,
+      "nonnumeric": 0,
+      "on_constant": 10,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/56378": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/56419": {
+      "attempts": 40,
+      "checks": 20,
+      "edit_miss": 20,
+      "exceptions": 0,
+      "nonnumeric": 10,
+      "original": 62,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 32,
+      "unverified": 20
+    },
+    "verified/56563": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 1
+    },
+    "verified/56915": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 3,
+      "pending": 0,
+      "sheets": 3,
+      "uncached_or_error": 13
+    },
+    "verified/56921": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 2,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/56953": {
+      "attempts": 9,
+      "checks": 27,
+      "exceptions": 0,
+      "nonnumeric": 9,
+      "original": 30,
+      "passed": 9,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 2
+    },
+    "verified/57033": {
+      "attempts": 12,
+      "checks": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "on_constant": 12,
+      "original": 1,
+      "pending": 0,
+      "sheets": 2,
+      "uncached_or_error": 0
+    },
+    "verified/57117": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/57262": {
+      "attempts": 47,
+      "checks": 76,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "on_constant": 28,
+      "original": 76,
+      "passed": 19,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/57354": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 23,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/57558": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 2,
+      "uncached_or_error": 0
+    },
+    "verified/57590": {
+      "attempts": 2,
+      "checks": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "on_constant": 2,
+      "original": 1,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/57612": {
+      "attempts": 10,
+      "checks": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "on_constant": 5,
+      "original": 12,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0,
+      "unverified": 5
+    },
+    "verified/57693": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/57743": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 1,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 17
+    },
+    "verified/57989": {
+      "attempts": 94,
+      "checks": 0,
+      "exceptions": 2,
+      "nonnumeric": 0,
+      "original": 133,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0,
+      "unverified": 94
+    },
+    "verified/58109": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 1,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/58147": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 1008,
+      "original": 26,
+      "pending": 0,
+      "sheets": 2,
+      "uncached_or_error": 0
+    },
+    "verified/5835": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/585-41": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/58687": {
+      "attempts": 25,
+      "checks": 14,
+      "edit_miss": 14,
+      "exceptions": 11,
+      "nonnumeric": 1,
+      "on_constant": 7,
+      "original": 222,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0,
+      "unverified": 4
+    },
+    "verified/58701": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 2,
+      "uncached_or_error": 0
+    },
+    "verified/58942": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/59160": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/59224": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 11,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/59595": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/59639": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/59734": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 2,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 13
+    },
+    "verified/59794": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/599-9": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 2,
+      "uncached_or_error": 0
+    },
+    "verified/6239": {
+      "attempts": 6,
+      "checks": 0,
+      "exceptions": 2,
+      "nonnumeric": 22,
+      "on_constant": 6,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/73-45": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/7665": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/7902": {
+      "attempts": 21,
+      "checks": 0,
+      "exceptions": 4,
+      "nonnumeric": 0,
+      "on_constant": 15,
+      "original": 17,
+      "pending": 0,
+      "sheets": 2,
+      "uncached_or_error": 0,
+      "unverified": 6
+    },
+    "verified/9391": {
+      "attempts": 132,
+      "checks": 0,
+      "exceptions": 12,
+      "nonnumeric": 0,
+      "on_constant": 132,
+      "original": 0,
+      "pending": 0,
+      "sheets": 2,
+      "uncached_or_error": 0
+    },
+    "verified/9569": {
+      "attempts": 2,
+      "checks": 0,
+      "exceptions": 1,
+      "nonnumeric": 0,
+      "on_constant": 2,
+      "original": 0,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    },
+    "verified/9726": {
+      "attempts": 0,
+      "exceptions": 0,
+      "nonnumeric": 0,
+      "original": 2,
+      "pending": 0,
+      "sheets": 1,
+      "uncached_or_error": 0
+    }
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "headers": [
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "no-referrer"
+        },
+        {
+          "key": "Permissions-Policy",
+          "value": "camera=(), microphone=(), geolocation=()"
+        },
+        {
+          "key": "Content-Security-Policy",
+          "value": "default-src 'self'; connect-src 'none'; img-src 'self' blob: data:; font-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self' 'unsafe-inline' 'wasm-unsafe-eval'; worker-src blob:; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'"
+        }
+      ]
+    },
+    {
+      "source": "/Aftercell.html",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "attachment; filename=\"Aftercell.html\""
+        }
+      ]
+    },
+    {
+      "source": "/Compare.xlsx",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "attachment; filename=\"Compare.xlsx\""
+        }
+      ]
+    },
+    {
+      "source": "/Box-Office.xlsx",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "attachment; filename=\"Box-Office.xlsx\""
+        }
+      ]
+    },
+    {
+      "source": "/Per-ticket.xlsx",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "attachment; filename=\"Per-ticket.xlsx\""
+        }
+      ]
+    },
+    {
+      "source": "/Two-Contracts.xlsx",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "attachment; filename=\"Two-Contracts.xlsx\""
+        }
+      ]
+    },
+    {
+      "source": "/Aftercell-source.zip",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "attachment; filename=\"Aftercell-source.zip\""
+        }
+      ]
+    },
+    {
+      "source": "/Aftercell.bundle",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "attachment; filename=\"Aftercell.bundle\""
+        }
+      ]
+    },
+    {
+      "source": "/aftercell-0.1.0.tgz",
+      "headers": [
+        {
+          "key": "Content-Disposition",
+          "value": "attachment; filename=\"aftercell-0.1.0.tgz\""
+        }
+      ]
+    },
+    {
+      "source": "/source.git/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=0, must-revalidate"
+        },
+        {
+          "key": "Content-Type",
+          "value": "application/octet-stream"
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><title>Aftercell recording studio</title>
+<style>
+@@fonts
+*{box-sizing:border-box}
+:root{--deep:#103f35;--green:#11694f;--ink:#132c27;--lime:#c0fa95;--paper:#f7f8f3}
+body{background:var(--paper);font:16px/1.4 Manrope,sans-serif;color:var(--ink);font-synthesis:none;margin:0;overflow:hidden}
+#stage{position:relative;width:1280px;height:628px;overflow:clip}
+iframe{position:absolute;top:0;left:0;width:1360px;height:944px;border:none;transform-origin:0 0;background:var(--paper)}
+.title{font:760 62px/1 Manrope,sans-serif;letter-spacing:-3px;margin-bottom:30px}
+i{font:italic 510 1.1em/.94 Newsreader,serif;color:var(--green)}
+#cover,#finish,#sheet{position:absolute;inset:0;display:flex;justify-content:center;align-items:center;flex-direction:column;background:radial-gradient(#d4e6d7 1px,transparent 1px) center/22px 22px,var(--paper)}
+#cover img{width:1140px;box-shadow:0 12px 38px #0f382a16;border:1px solid #d0e0d5;border-radius:12px}
+#sheet{justify-content:flex-start}
+#sheet .top{display:flex;justify-content:space-between;align-items:center;width:1160px;margin:46px 0 24px}
+#sheet .top span{font:17px/1.4 Plex,monospace;color:var(--green)}
+#sheet .top b{font-weight:770;font-size:34px;letter-spacing:-1.45px}
+#sheet section{overflow:hidden;flex:none;height:445px;width:1160px;border-radius:12px;border:1px solid #c9d7cd;box-shadow:0 9px 30px #0f382a12;background:white}
+#sheet img{width:1160px;display:block}
+#finish>b{display:flex;align-items:center;gap:22px;font-size:104px;letter-spacing:-6px;line-height:1.28}
+#finish svg{width:105px;height:105px}
+#finish i{font-size:56px;letter-spacing:-1.9px;margin-top:28px}
+#finish small{margin-top:45px;font:18px/1.3 Plex,monospace;text-transform:uppercase;letter-spacing:.7px;color:#355e4c}
+[hidden]{display:none!important}
+footer{position:absolute;inset:auto 0 0;height:92px;padding:0 48px;color:white;background:#103c33;display:flex;align-items:center;gap:32px}
+footer .brand{font-size:24px;font-weight:760;display:flex;align-items:center;gap:10px;letter-spacing:-1.1px}
+footer svg{height:38px;width:38px;background:var(--lime);padding:2px;border-radius:11px}
+footer #note{border-left:1px solid #ffffff50;padding:2px 0 2px 32px;font-size:24px;white-space:nowrap;letter-spacing:-.55px;font-weight:600}
+footer #note b{color:var(--lime);font-weight:770}
+footer #act{margin-left:auto;font:16px/1 Plex,monospace;color:#c0fad1}
+#pointer,#pulse{position:absolute;pointer-events:none;left:0;top:0;z-index:10}
+#pointer{filter:drop-shadow(0 2px 3px #0005)}
+#pulse{border:2.5px solid #087e56;width:38px;height:38px;border-radius:50%;opacity:0;box-shadow:0 0 0 1px #fff7}
+#progress{position:absolute;height:3px;bottom:0;left:0;background:var(--lime)}
+</style>
+</head><body>
+<div id="stage">
+<iframe id="app" title="Offline application in use"></iframe>
+<div id="sheet" hidden><div class="top"><b>Tour settlement &nbsp; / &nbsp; Compare.xlsx</b><span>Recalculated in LibreOffice Calc</span></div><section><img alt="The resulting workbook"></section></div>
+<div id="finish" hidden><b>@@mark Aftercell</b><i>Same numbers. Two payouts.</i><small>Offline HTML &nbsp; · &nbsp; Excel export &nbsp; · &nbsp; Open source</small></div>
+<div id="pulse"></div><svg id="pointer" hidden width="30" height="35" viewBox="0 0 30 35"><path d="M2 2L4 28L11 21L16 32L22 29L16 18L27 18Z" stroke-linejoin="round" fill="#142c27" stroke="white" stroke-width="2.5"/></svg>
+</div>
+<footer><div class="brand">@@mark Aftercell</div><div id="note"></div><span id="act"></span><div id="progress"></div></footer>
+</body></html>

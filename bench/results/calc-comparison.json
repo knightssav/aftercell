@@ -1,0 +1,44 @@
+{
+  "calc": "LibreOfficeDev 26.8.0.0.alpha0 2c87e51eeaa2b413ff4ae097b2705eea1995d8e5",
+  "comparisons": [
+    {
+      "price": 50,
+      "tickets": 160,
+      "percent": 35000.0,
+      "flat": 35000,
+      "gap": 0.0
+    },
+    {
+      "price": 60,
+      "tickets": 160,
+      "percent": 36440.0,
+      "flat": 36600,
+      "gap": 160.0
+    },
+    {
+      "price": 75,
+      "tickets": 160,
+      "percent": 38600.0,
+      "flat": 39000,
+      "gap": 400.0
+    },
+    {
+      "price": 60,
+      "tickets": 200,
+      "percent": 38600.0,
+      "flat": 38800,
+      "gap": 200.0
+    }
+  ],
+  "live_payout_after_price_edit": 38600,
+  "assertion_after_price_edit": [
+    "E2",
+    "Operator assertion",
+    "=D2*0.1",
+    "=B2*5",
+    1200,
+    800,
+    400
+  ],
+  "invoice_total_after_hours_edit": 2038
+}
