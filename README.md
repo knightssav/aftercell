@@ -1,14 +1,21 @@
 # Aftercell
 
-**Same numbers. Two payouts.** Find the price change that exposes a disputed fee, then take both models into Excel.
+**Two formulas fit every row of a $35,000 tour settlement. One ticket price change puts them $400 apart.**
 
-[Download Compare.xlsx](https://aftercell-xlsx.vercel.app/Compare.xlsx) · [Open the app](https://aftercell-xlsx.vercel.app/app/) · [Download for offline use](https://aftercell-xlsx.vercel.app/Aftercell.html) · [Watch 36 seconds](https://aftercell-xlsx.vercel.app/Aftercell-demo.mp4)
+[Download Compare.xlsx](https://aftercell-xlsx.vercel.app/Compare.xlsx) · [Move the price](https://aftercell-xlsx.vercel.app/#price=75) · [Open the app](https://aftercell-xlsx.vercel.app/app/) · [Run offline](https://aftercell-xlsx.vercel.app/Aftercell.html) · [Watch 36 seconds](https://aftercell-xlsx.vercel.app/Aftercell-demo.mp4)
 
-A five-city tour settled at **$35,000**. Every ticket sold for $50. Austin sold 160 tickets and paid **$800** in venue fees. Was the fee 10% of sales or $5 per ticket? Both explain every row.
+Aftercell finds competing formulas in a table of numbers, picks an edit that makes them disagree and exports both models to Excel. It runs locally in your browser.
 
-Open [the comparison workbook](examples/compare.xlsx) and change **B3** from **50 to 75**. One rule pays the tour **$38,600**. The other pays **$39,000**. You have a $400 question for the promoter before signing the next quote.
+<a href="https://aftercell-xlsx.vercel.app/#price=75">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="docs/Payouts.png">
+    <img src="docs/Payouts.gif" width="960" alt="Raising Austin’s ticket price from $50 to $75 separates the tour payouts. A 10% fee leaves $38,600 and a flat fee of $5 per ticket leaves $39,000.">
+  </picture>
+</a>
 
-![Aftercell showing a local box office report and a choice between $960 under a percentage fee and $800 under a per-ticket fee](docs/Preview.png)
+In the [five-city example](examples/box-office.csv), every ticket sold for $50. Austin sold 160 tickets and paid **$800** in venue fees. Was the fee 10% of sales or $5 per ticket? Both explain every row.
+
+Open [the comparison workbook](examples/compare.xlsx) and change **B3** from **50 to 75**. Before signing the next quote, ask the promoter whether Austin owes **$1,200 or $800** at the new price.
 
 | Austin price | Tour payout at 10% of sales | Tour payout at $5 per ticket | Difference |
 |---:|---:|---:|---:|
@@ -17,6 +24,8 @@ Open [the comparison workbook](examples/compare.xlsx) and change **B3** from **5
 | $75 | $38,600 | $39,000 | $400 |
 
 The workbook uses ordinary spreadsheet formulas. Open it in Excel or LibreOffice. No macros, account or API key.
+
+Built by [Nick Savage](https://github.com/knightssav) at [Savage AI Studios](https://savageaistudios.com/). For help with a recurring quote or settlement, describe the fee rule and the decision. Keep client files private.
 
 ## Find the question in your own numbers
 
@@ -30,11 +39,13 @@ Start with a static quote or settlement. Open [Aftercell](https://aftercell-xlsx
 
 ### Build from source
 
-Get the [source ZIP](https://aftercell-xlsx.vercel.app/Aftercell-source.zip) or the [Git bundle](https://aftercell-xlsx.vercel.app/Aftercell.bundle). With the bundle on disk, run `git clone Aftercell.bundle aftercell` and `cd aftercell`.
+Clone the current source, or download the [0.1.0 source ZIP](https://aftercell-xlsx.vercel.app/Aftercell-source.zip) or [Git bundle](https://aftercell-xlsx.vercel.app/Aftercell.bundle). With the bundle on disk, replace the clone command below with `git clone Aftercell.bundle aftercell`.
 
 Use Node.js 22.14 or newer and npm. Dependency installation needs access to the npm registry. The resulting HTML runs offline.
 
 ```sh
+git clone https://github.com/knightssav/aftercell.git
+cd aftercell
 npm ci
 npm run build
 npm test
@@ -120,6 +131,6 @@ The first ten testers run the example **and** one of their own messy files, unco
 
 [TaCLe](https://github.com/ML-KULeuven/tacle) learns constraints in tables. [Spreadsheet Auditor](https://github.com/VanshSaraf/spreadsheet-auditor) describes formula inference and exception detection. [FxBench](https://github.com/SANKET7738/fxbench) evaluates inline formula completion. Aftercell explores what happens when you make competing explanations executable, find a change that separates them, and give both back to the user as a spreadsheet.
 
-A small counterexample is a useful contribution. [How to contribute](CONTRIBUTING.md) explains how to submit a synthetic case without exposing a real workbook.
+Can you make a formula fit every row and still fail on the next edit? [Submit a small invented counterexample](https://github.com/knightssav/aftercell/issues/new?template=counterexample.yml). [How to contribute](CONTRIBUTING.md) explains how to keep your real workbook private.
 
 [MIT](LICENSE) for original source. Bundled software, OCR model and fonts retain their [own licenses](NOTICE.md). Corpus archives are separate research inputs.

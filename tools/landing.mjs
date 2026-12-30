@@ -5,7 +5,7 @@ import { address, compare, infer, parseDelimited, probe, simulate, writeWorkbook
 
 const base = '.release/';
 mkdirSync(base,{recursive:true});
-for (const name of ['index.html','main.css','evidence','field-test','vercel.json']) copy('site/'+name,base+name,{recursive:true});
+for (const name of ['index.html','main.css','evidence','field-test','vercel.json','settlement.png']) copy('site/'+name,base+name,{recursive:true});
 const plan = infer(parseDelimited(read('examples/box-office.csv','utf8')));
 const [fee] = simulate(plan).pending;
 const q = probe(plan,fee);
@@ -31,6 +31,7 @@ for (const [from,to] of [
   ['node_modules/@fontsource-variable/manrope/files/manrope-latin-wght-normal.woff2','manrope.woff2'],
   ['node_modules/@fontsource/ibm-plex-mono/files/ibm-plex-mono-latin-400-normal.woff2','plex.woff2'],
   ['src/app/mark.svg','mark.svg'],['.web/index.html','app/index.html'],['.web/index.html','Aftercell.html'],
+  ['docs/Payouts.png','payouts.png'],
   ['examples/compare.xlsx','Compare.xlsx'], ['examples/two-contracts.xlsx','Two-Contracts.xlsx'],
   ['examples/box-office.csv','settlement.csv'], ['examples/box-office-next.csv','next-report.csv'],
   ['examples/recovered.xlsx','Box-Office.xlsx'],

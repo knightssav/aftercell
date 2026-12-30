@@ -1,0 +1,44 @@
+name: A formula fails on the next edit
+description: Share an invented example and the edit that reveals a wrong prediction.
+title: "Counterexample — "
+body:
+  - type: markdown
+    attributes:
+      value: |
+        This issue and your username will be public. Use fictional numbers and labels only.
+        Keep client data, screenshots, logs, exports and private links off GitHub.
+        Return field-test counts privately to the person who invited you.
+  - type: textarea
+    id: table
+    attributes:
+      label: Smallest invented table
+      description: Paste a few rows as CSV. Include a header.
+      render: text
+      placeholder: |
+        Units,Price,Fee
+        2,50,10
+        3,50,15
+    validations:
+      required: true
+  - type: textarea
+    id: edit
+    attributes:
+      label: One edit and what should happen
+      description: Which input changed? What should stay fixed? What did Aftercell predict instead?
+      placeholder: Change the first price from 50 to 75. The fee should stay at 10 because it is 5 per unit.
+    validations:
+      required: true
+  - type: textarea
+    id: reproduce
+    attributes:
+      label: How to reproduce
+      description: Give the browser or CLI version and steps. Mention any rule choice, repair or second report.
+    validations:
+      required: true
+  - type: checkboxes
+    id: privacy
+    attributes:
+      label: Public example
+      options:
+        - label: I used made-up data and included no private material.
+          required: true

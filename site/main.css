@@ -21,6 +21,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,summary:focus-visible,s
 nav{gap:2rem}
 nav a,nav button{text-decoration:none;color:inherit;font-size:.94rem}
 nav a:hover,nav button:hover{text-decoration:underline}
+nav .source svg{vertical-align:-.17em;margin-right:.36em}
 nav .source{background:var(--mint);padding:.6rem 1rem;border-radius:9px;color:var(--forest)}
 .hero,.story,.split{display:grid;grid-template-columns:1fr .96fr;align-items:center;gap:clamp(2rem,6vw,6.5rem);padding-block:clamp(4.5rem,6.7vw,7rem)}
 .hero{min-height:min(42rem,78vh)}
@@ -39,6 +40,9 @@ p+p,h2+p,h3+p{margin-top:1rem}
 .button.secondary{background:white;color:var(--forest);border-color:#a1b8ac}
 .button.secondary:hover{background:var(--mint)}
 .lead .footnote,small,.footnote{display:block;font-size:.9rem;color:var(--soft);margin-top:1rem}
+.lead .byline{font-size:.91rem;color:var(--soft);margin-top:.6rem}
+.byline a{font-weight:650}
+.studio{border-top:1px solid #bdcec4;margin-top:1.8rem;padding-top:1.25rem;font-size:1rem}
 .sheet{background:white;box-shadow:0 22px 60px -28px #103f3540,0 1px 2px #163e3414;border:1px solid var(--line);border-radius:18px;overflow:hidden;min-width:0;font-variant-numeric:tabular-nums}
 .sheet-top{padding:1.3rem 1.65rem;background:var(--forest);color:#edfff4;letter-spacing:.01em}
 .sheet-top b{font-size:1.3rem;letter-spacing:-.03em;color:white}
@@ -68,6 +72,9 @@ td,code,dd{font-family:var(--mono);font-weight:400}
 .result strong{font:clamp(2rem,3.3vw,2.9rem)/1.35 var(--mono);letter-spacing:-.06em;color:var(--forest)}
 .slip{font-size:.91rem;color:var(--soft);padding:.85rem 1.65rem}
 .slip button:hover{text-decoration:underline}
+.slip button{min-height:1.8rem}
+#manual:not([hidden]){display:block;font-size:.9rem;color:var(--soft);padding:0 1rem 1rem}
+#sample-url{display:block;border:1px solid #77998c;padding:.5rem;border-radius:.35rem;background:var(--paper);color:var(--ink);font:1rem var(--mono);width:100%}
 .dark{background:var(--forest);color:white}
 .dark a,.dark .kicker{color:var(--lime)}
 .dark p:not(.kicker){color:#d9e9e3}

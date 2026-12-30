@@ -1,0 +1,98 @@
+<!doctype html>
+<html lang="en">
+<meta charset="UTF-8">
+<title>Aftercell · a tour settlement</title>
+<style>
+%%FONTS%%
+:root{--green:#103f35;--ink:#0b322a;--mint:#bcfa96;--paper:#f9fbf6;--mono:Plex,monospace}
+*{box-sizing:border-box}
+body{--progress:0;--pop:0;--opacity:1;--rise:0px;margin:0;background:var(--green);width:1200px;height:630px;color:var(--paper);overflow:hidden;font:600 22px/1.32 Manrope,sans-serif;-webkit-font-smoothing:antialiased}
+main{width:100%;height:100%;position:relative}
+h1,p,b,h2{margin:0}
+header,.caption,.price,.line,footer,.brand,.sum,.track,.head{display:flex;align-items:center;justify-content:space-between}
+header{position:absolute;left:67px;top:59px}
+.brand{gap:13px;font-size:34px;font-weight:800;letter-spacing:-.055em}
+.brand svg{width:47px;height:47px;outline:2px solid #6a9d84;border-radius:13px}
+.eyebrow{color:#bef1cd;font:400 17px var(--mono);text-transform:uppercase;letter-spacing:.1em}
+header .eyebrow{display:none}
+.copy{position:absolute;top:169px;left:65px;width:500px;opacity:var(--opacity);transform:translateY(var(--rise))}
+h1{font-size:89px;letter-spacing:-.064em;word-spacing:.04em;font-weight:800;line-height:1.015}
+em{font-style:normal;color:var(--mint)}
+p{text-wrap:balance;font-size:28px;line-height:1.35;width:430px;margin-top:26px;letter-spacing:-.028em;font-weight:560;color:#eaf5ef}
+footer{position:absolute;left:68px;bottom:57px;font-size:20px;letter-spacing:-.02em;gap:12px;color:#c3dfd0}
+footer i{width:5px;height:5px;background:var(--mint);border-radius:50%}
+footer .url{display:none}
+.ticket{background:var(--paper);width:528px;position:absolute;top:69px;right:65px;color:var(--ink);padding:32px 34px 29px;border-radius:22px;box-shadow:0 25px 48px #041f1738}
+.caption{font-family:var(--mono);font-weight:400;color:#3c6558;letter-spacing:.045em;text-transform:uppercase;font-size:18px}
+.price{margin-top:12px}
+.price b{font-size:30px;font-weight:780;letter-spacing:-.04em}
+output{font:400 38px/1.25 var(--mono);color:#133e7b;background:#dfecff;border:2px solid #9ebcea;padding:0 16px;border-radius:10px}
+.track{height:29px;position:relative;margin:11px 4px 18px}
+.rail{width:100%;background:#d4e3d8;height:8px;border-radius:8px}
+.rail:before{content:"";display:block;width:calc(100% * var(--progress));height:100%;background:#14745a;border-radius:8px}
+.thumb{position:absolute;left:calc(100% * var(--progress));transform:translateX(-50%);border-radius:50%;background:#086349;width:24px;height:24px;box-shadow:0 0 0 4px white,0 0 0 6px #086349}
+.head{padding:14px 0 12px;border-top:1px solid #c3d4ca;text-transform:uppercase;font:400 16px var(--mono);letter-spacing:.07em;color:#4e675e}
+.line{font-size:25px;letter-spacing:-.03em;margin:0 0 14px}
+.line strong{font:400 33px/1.25 var(--mono);letter-spacing:-.05em}
+.tear{border-bottom:2px dashed #b7c9bd;margin:26px 0 23px;position:relative}
+.tear:before,.tear:after{content:"";position:absolute;width:30px;height:30px;background:var(--green);border-radius:50%;top:-14px}
+.tear:before{left:-49px}.tear:after{right:-49px}
+.sum{background:#def2df;padding:10px 17px;border-radius:12px;line-height:1.2}
+.sum b{font-size:25px;letter-spacing:-.045em;font-weight:760}
+.sum strong{font:400 46px var(--mono);letter-spacing:-.06em;color:#0a4e35;transform:scale(calc(1 + var(--pop) * .1))}
+.portrait{width:720px;height:1280px}
+.portrait header{left:54px;top:108px;right:72px}
+.portrait .eyebrow{display:block;font-size:16px}
+.portrait .copy{left:52px;top:202px;width:605px}
+.portrait h1{font-size:81px;line-height:1.005}
+.portrait p{margin-top:19px;width:576px;font-size:30px;line-height:1.22}
+.portrait .ticket{top:489px;left:54px;width:579px}
+.portrait .price b{font-size:32px}
+.portrait .line{font-size:27px}
+.portrait .line strong{font-size:37px}
+.portrait .sum strong{font-size:52px}
+.portrait footer{left:55px;bottom:164px;display:block;color:white}
+.portrait .studio{font-size:22px;color:#cfe7d8}
+.portrait footer i,.portrait .info{display:none}
+.portrait .url{display:block;color:var(--mint);font:400 23px var(--mono);margin-top:9px}
+</style>
+<body>
+<main>
+  <header><div class="brand">%%MARK%% Aftercell</div><div class="eyebrow">Tour settlement</div></header>
+  <div class="copy"><h1><span id="a">The</span><br><em id="b">$400 question.</em></h1><p id="sub"></p></div>
+  <section class="ticket">
+    <div class="caption"><span>Austin, TX</span><span>160 tickets</span></div>
+    <div class="price"><b>Ticket price</b><output id="price">$50</output></div>
+    <div class="track"><div class="rail"></div><div class="thumb"></div></div>
+    <div class="head"><span>Venue fee</span><span>Tour payout</span></div>
+    <div class="line"><span>10% of sales</span><strong id="percentage"></strong></div>
+    <div class="line"><span>$5 per ticket</span><strong id="flat"></strong></div>
+    <div class="tear"></div>
+    <div class="sum"><b>Payout gap</b><strong id="gap"></strong></div>
+  </section>
+  <footer><span class="studio">Savage AI Studios</span><i></i><span class="info">Open source</span>
+    <span class="url">github.com/knightssav/aftercell</span></footer>
+</main>
+<script>
+const rows=%%ROWS%%;
+const el=id=>document.getElementById(id);
+const money=n=>'$'+n.toLocaleString('en-US');
+function render({price,portrait,wording,pop=0,opacity=1,rise=0}){
+  const body=document.body;
+  body.classList.toggle('portrait',portrait);
+  const [, ,percentage,flat,gap]=rows[price-25];
+  for(const [id,amount] of Object.entries({price,percentage,flat,gap}))
+    el(id).textContent=money(amount);
+  const [a,b,sub]=wording;
+  el('a').textContent=a;
+  el('b').textContent=b;
+  el('sub').textContent=sub;
+  body.style.setProperty('--progress',String((price-25)/75));
+  body.style.setProperty('--pop',String(pop));
+  body.style.setProperty('--opacity',String(opacity));
+  body.style.setProperty('--rise',rise+'px');
+  return [percentage,flat,gap];
+}
+</script>
+</body>
+</html>

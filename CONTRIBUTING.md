@@ -2,6 +2,8 @@
 
 The most useful contribution is a small synthetic table that exposes a wrong result on a future edit.
 
+[Open a counterexample](https://github.com/knightssav/aftercell/issues/new?template=counterexample.yml) with the smallest invented numbers that reproduce it. Steps 1–3 are enough for a report. For a code change, also follow step 4.
+
 1. Create an original example with fictional labels and numbers. Avoid real reports, excerpts, screenshots, metadata, company names and client information.
 2. State what should remain fixed, one input change, the expected output, and which competing explanations fit the original. If proposing a repair, include a case where the discrepancy is legitimate.
 3. Include the version, platform and a minimal command or action. If sharing field results use only the [counts protocol](docs/Field-test.md). Please keep the entire detailed JSON report private.

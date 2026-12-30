@@ -4,6 +4,12 @@
   "description": "Compare disputed fee rules, reconstruct formulas from table values and test Excel models locally.",
   "type": "module",
   "license": "MIT",
+  "author": "Nick Savage (https://savageaistudios.com/)",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/knightssav/aftercell.git"
+  },
+  "bugs": "https://github.com/knightssav/aftercell/issues",
   "engines": {
     "node": ">=22.14"
   },
@@ -34,6 +40,7 @@
     "docs/*.md",
     "docs/OCR-NOTICES.txt",
     "docs/*.png",
+    "docs/*.gif",
     "examples/*.csv",
     "examples/*.xlsx",
     "examples/*.png",

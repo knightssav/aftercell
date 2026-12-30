@@ -113,3 +113,15 @@ done
 ```
 
 To regenerate the silent demo, run `python3 tests/calc.py --frames bench/runs/frames` followed by `python3 tools/demo.py --frames bench/runs/frames --stills bench/runs/stills --out bench/runs/Aftercell-demo.mp4`. Captions and camera movements compress the walkthrough. The opening numbers are from Calc recalculation and the app views are captured from the built offline file.
+
+### Reproduce the launch examples
+
+The site builder uses the same CSV and comparison engine as the app. It checks all 76 prices against closed-form payout equations. The preview renderer reads that price table, verifies each rendered value again and produces a still, a single-play GIF and an optional 15-second vertical clip.
+
+```sh
+npm run site
+python3 tests/landing.py
+python3 tools/showcase.py --out bench/runs/showcase --video bench/runs/Aftercell-Short.mp4
+```
+
+The local site shell goes into `.release/`. The full 36-second recording, source archives, Git mirror, package tarball and distribution checksums are separate release assets. The hosted build serves those downloads alongside the shell. The price link copies only an integer for Austin in the demonstration. It has no connection to an imported file.

@@ -104,6 +104,10 @@ with sync_playwright() as pw:
     p=ctx.new_page()
     p.goto(origin+'/')
     widths(p,'home')
+    external={link.get_attribute('href') for link in p.locator('a[href^="https://"]').all()}
+    assert external=={'https://github.com/knightssav/aftercell','https://github.com/knightssav',
+                      'https://savageaistudios.com/'},external
+    assert p.locator('meta[property="og:image"]').get_attribute('content')=='https://aftercell-xlsx.vercel.app/payouts.png'
     for price in range(25,101):
         p.locator('#price').fill(str(price))
         assert p.locator('#pct').inner_text()==f'${35000+144*(price-50):,}'
@@ -114,6 +118,31 @@ with sync_playwright() as pw:
     p.locator('[data-price="75"]').click()
     assert p.locator('#gap').inner_text()=='$400'
     print('OK all 76 price changes, preset buttons and reset')
+    p.goto(origin+'/#price=43')
+    p.locator('#gap',has_text='$112').wait_for()
+    assert p.locator('#price').input_value()=='43'
+    p.locator('#price').fill('64')
+    assert p.url==origin+'/#price=64'
+    p.locator('#copy').click()
+    p.get_by_text('Link copied',exact=True).wait_for()
+    assert p.evaluate('navigator.clipboard.readText()')=='https://aftercell-xlsx.vercel.app/#price=64'
+    p.locator('#reset').click()
+    assert p.url==origin+'/#price=50'
+    assert p.locator('#copy').inner_text()=='Copy price link'
+    for bad in ['#price=24','#price=101','#price=60.1','#price=65&label=private','#price=025','#price=75%20']:
+        p.goto(origin+'/'+bad)
+        p.locator('#copy').click()
+        p.get_by_text('Link copied',exact=True).wait_for()
+        assert p.evaluate('navigator.clipboard.readText()')=='https://aftercell-xlsx.vercel.app/#price=50'
+    blocked=ctx.new_page()
+    blocked.add_init_script("Object.defineProperty(navigator,'clipboard',{value:undefined})")
+    blocked.goto(origin+'/#price=100')
+    blocked.locator('#copy').click()
+    assert blocked.locator('#sample-url').input_value()=='https://aftercell-xlsx.vercel.app/#price=100'
+    blocked.locator('#reset').click()
+    assert blocked.locator('#manual').is_hidden() and not blocked.locator('#sample-url').input_value()
+    blocked.close()
+    print('OK price-only links, fresh opens, unsafe fragments excluded and manual copy fallback')
     for path,name in [('/evidence/','evidence'),('/field-test/','field-test')]:
         p.goto(origin+path)
         widths(p,name)

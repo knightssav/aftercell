@@ -8,7 +8,16 @@
   <meta name="description" content="Find the ticket price that exposes a disputed venue fee. Compare tour settlements and quotes, then take both models into Excel. Local, open source, no account.">
   <meta property="og:title" content="Aftercell · Same numbers. Two payouts.">
   <meta property="og:description" content="One price change exposes a $400 difference. Try it in Excel and rebuild the rules from a static table.">
-  <meta property="og:image" content="https://aftercell-xlsx.vercel.app/settlement.png">
+  <link rel="canonical" href="https://aftercell-xlsx.vercel.app/">
+  <meta name="author" content="Nick Savage, Savage AI Studios">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://aftercell-xlsx.vercel.app/">
+  <meta property="og:site_name" content="Aftercell by Savage AI Studios">
+  <meta property="og:image" content="https://aftercell-xlsx.vercel.app/payouts.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="At $75 a ticket, the tour pays $38,600 with a 10% venue fee or $39,000 at $5 per ticket.">
+  <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/mark.svg">
   <link rel="stylesheet" href="/main.css">
   <script src="/price.js" defer></script>
@@ -18,7 +27,7 @@
     <a class="logo" href="/"><img alt="" src="/mark.svg" width="35" height="35">Aftercell</a>
     <nav aria-label="Main">
       <a href="#watch">Demo</a><a href="/evidence/">Evidence</a><a href="/field-test/">Field test</a>
-      <a class="source" href="/Aftercell-source.zip" download>Source code</a>
+      <a class="source" href="https://github.com/knightssav/aftercell" aria-label="View Aftercell on GitHub"><svg aria-hidden="true" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-linejoin="round" stroke-width="2"><path d="m12 2 3.1 6.4 7.1 1-5.1 5 1.2 7.1-6.3-3.4-6.3 3.4 1.2-7.1-5.1-5 7.1-1Z"/></svg>GitHub</a>
     </nav>
   </header>
   <main>
@@ -32,6 +41,7 @@
           <a class="button secondary" href="/app/">Open Aftercell</a>
         </div>
         <p class="footnote">In Excel or LibreOffice, change the blue cell <b>B3</b> from 50 to 75.</p>
+        <p class="byline">Built by <a href="https://github.com/knightssav">Nick Savage</a> at <a href="https://savageaistudios.com/">Savage AI Studios</a>.</p>
       </section>
       <section class="sheet" aria-label="Interactive payout comparison">
         <div class="sheet-top"><b>Austin, TX</b><span>160 tickets sold</span></div>
@@ -53,7 +63,13 @@
           </tbody>
         </table>
         <div class="result" aria-live="polite" aria-atomic="true"><div><b>Payout gap</b><span id="why">The per-ticket deal pays more.</span></div><strong id="gap">$400</strong></div>
-        <div class="slip"><span>Five-city example</span><button id="reset" type="button">Reset to $50</button></div>
+        <div class="slip">
+          <button id="copy" type="button" aria-live="polite">Copy price link</button>
+          <button id="reset" type="button">Reset to $50</button>
+        </div>
+        <label id="manual" hidden>Copy this sample link
+          <input id="sample-url" readonly type="text" spellcheck="false">
+        </label>
       </section>
     </div>
     <section class="dark" id="watch">
@@ -113,9 +129,11 @@
           <p>Use a quote or a settlement with repeated arithmetic. Paste exact cells, CSV, TSV or saved Excel values. Image reading is experimental. The reader missed a number without flagging it on a clean render. Phone photos are untested.</p>
           <p>The offline file includes the reader, fonts and calculation engine. No file uploads, accounts or analytics in the app.</p>
           <div class="actions"><a class="button" href="/app/">Open Aftercell</a><a href="/field-test/">Run the field test</a></div>
+          <p class="studio">Pricing shows or checking the same quote every week? <a href="https://savageaistudios.com/">Talk to Savage AI Studios</a> about the rule you need to check. Keep client files private.</p>
         </div>
         <div class="downloads">
           <a href="/Aftercell.html" download>Offline app <span>HTML · 6.1 MB</span></a>
+          <a href="https://github.com/knightssav/aftercell">Browse on GitHub <span>Code &amp; issues</span></a>
           <a href="/Aftercell-source.zip" download>Source, tests &amp; methods <span>ZIP · MIT code</span></a>
           <a href="/Aftercell.bundle" download>Git repository <span>Offline bundle</span></a>
           <a href="/aftercell-0.1.0.tgz" download>Command line &amp; library <span>Node.js · TGZ</span></a>
