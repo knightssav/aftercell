@@ -12,3 +12,11 @@ scratch/
 .venv/
 
 .release/
+
+# Local hosting configuration and private field-test downloads
+.vercel/
+first-ten*.json
+Field-Test*.xlsx
+Aftercell-results*.xlsx
+Aftercell-kit*.zip
+~$*.xlsx
