@@ -1,0 +1,67 @@
+AFTERCELL   /   THE $400 QUESTION
+A worked tour settlement by Nick Savage at Savage AI Studios
+https://aftercell-xlsx.vercel.app/#price=75
+
+TRY IT IN EXCEL OR LIBREOFFICE
+Open Compare.xlsx. In the Compare sheet change the blue cell B3 from 50 to 75.
+Austin still sells 160 tickets. Only the ticket price changes.
+
+At $50, the venue gets $800 either way. At $75, the venue takes $1,200 under
+a 10% gross deal or $800 under a $5 per-ticket deal. Ask which deal applies
+before signing. The $400 gap is a difference between two hypothetical payouts.
+This is a made-up example. No customer savings are claimed.
+
+SHORT CAPTION
+Two formulas fit every city on a $35,000 tour. Change one ticket price and
+they're $400 apart. Which rule is in the agreement? Try Aftercell in one cell.
+https://aftercell-xlsx.vercel.app/#price=75
+
+NEWSLETTER COPY
+A venue gets $800 on 160 tickets at $50 each. What does it get when the
+ticket price rises to $75? Aftercell finds two fee rules that fit the original
+settlement and shows where they disagree. Nick Savage built the open-source
+tool to compare the consequences in Excel. It runs locally in a browser
+and keeps both formulas in the workbook for review.
+
+VISUAL DESCRIPTION
+The Austin ticket price moves from $50 to $75. Both tour payouts start at
+$35,000. A venue fee of 10% of sales leaves $38,600. A fee of $5 per ticket
+leaves $39,000. The difference is $400.
+
+IN THIS KIT
+Compare.xlsx             Editable example, no macros
+The-400-Question.pdf     One-page handout with a QR code to the example
+Aftercell-Short.mp4      15 seconds, vertical, silent, on-screen text
+Aftercell-demo.mp4       36 seconds, landscape, silent, workbook and app
+Payouts.png              1200 x 630 image for an article or social post
+Payouts.gif              A single 4.5-second animation of the edit
+Two-Contracts.xlsx       Challenge file for the app's Test recovery feature
+
+WHAT THE LONGER DEMO SHOWS
+In LibreOffice, changing one price separates the payouts. Working from the
+exact table, Aftercell proposes a different test at $60. The fees would be
+$960 or $800. The slider compares outcomes and the workbook keeps both
+models. A second report supports one fee rule. Last comes an experimental
+image import. Review every reading. Phone photos have not been tested.
+
+LIMITS
+A pattern can fit every row and still be wrong. A selection is labeled
+"Operator assertion" and the alternative stays in the exported file. Check
+the original contract. On 211 held-out public workbooks, 24 received any
+automatic proposal. Only 2,413 of 4,990 proposals passed local edit tests.
+Read the evidence before describing what the software can recover.
+
+LINKS AND CREDIT
+Aftercell by Nick Savage at Savage AI Studios
+Studio           https://savageaistudios.com/
+Builder          https://github.com/knightssav
+Project          https://github.com/knightssav/aftercell
+Interactive      https://aftercell-xlsx.vercel.app/#price=75
+Workbook         https://aftercell-xlsx.vercel.app/Compare.xlsx
+Demo transcript  https://aftercell-xlsx.vercel.app/#watch
+Evidence         https://aftercell-xlsx.vercel.app/evidence/
+Source license   https://github.com/knightssav/aftercell/blob/main/LICENSE
+Notices          https://github.com/knightssav/aftercell/blob/main/NOTICE.md
+
+Please keep real settlement files and client details private. For a technical
+example, use a small table with invented numbers.

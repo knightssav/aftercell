@@ -27,6 +27,8 @@ The workbook uses ordinary spreadsheet formulas. Open it in Excel or LibreOffice
 
 Built by [Nick Savage](https://github.com/knightssav) at [Savage AI Studios](https://savageaistudios.com/). For help with a recurring quote or settlement, describe the fee rule and the decision. Keep client files private.
 
+Teaching or sharing the example? Get the [one-page guide](docs/The-400-Question.pdf) or [videos and media kit](https://aftercell-xlsx.vercel.app/press/).
+
 ## Find the question in your own numbers
 
 Start with a static quote or settlement. Open [Aftercell](https://aftercell-xlsx.vercel.app/app/), paste the cells or bring a CSV, TSV or XLSX. The built-in [tour example](examples/box-office.csv) starts from exact values. For a fully local copy, download **Aftercell.html** and open it in a modern browser. It contains the fonts, calculation engine and optional image reader.

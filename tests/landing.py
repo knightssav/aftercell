@@ -143,6 +143,24 @@ with sync_playwright() as pw:
     assert blocked.locator('#manual').is_hidden() and not blocked.locator('#sample-url').input_value()
     blocked.close()
     print('OK price-only links, fresh opens, unsafe fragments excluded and manual copy fallback')
+    p.locator('a[href="/press/"]').click()
+    assert p.url==origin+'/press/'
+    widths(p,'press')
+    assert p.locator('video').get_attribute('preload')=='none'
+    assert p.locator('video source').get_attribute('src')=='/Aftercell-Short.mp4'
+    assert p.locator('a[href="/Aftercell-Media.zip"][download]').count()==1
+    assert p.locator('a[href="/The-400-Question.pdf"]').count()==2
+    p.locator('#copy-caption').click()
+    p.get_by_text('Caption and link copied',exact=True).wait_for()
+    saved=p.evaluate('navigator.clipboard.readText()')
+    assert saved==p.locator('#caption').inner_text() and saved.endswith('https://aftercell-xlsx.vercel.app/#price=75')
+    blocked=ctx.new_page()
+    blocked.add_init_script("Object.defineProperty(navigator,'clipboard',{value:undefined})")
+    blocked.goto(origin+'/press/')
+    blocked.locator('#copy-caption').click()
+    assert blocked.evaluate('getSelection().toString()')==saved
+    blocked.close()
+    print('OK media resources and accessible text copy fallback')
     for path,name in [('/evidence/','evidence'),('/field-test/','field-test')]:
         p.goto(origin+path)
         widths(p,name)
