@@ -1,0 +1,125 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="theme-color" content="#103f35">
+  <meta name="robots" content="noindex">
+  <title>Try Aftercell with one messy spreadsheet</title>
+  <meta name="description" content="An open call for ten people who settle shows, check quotes or reconcile reports. Bring one messy file. Keep it on your device.">
+  <link rel="canonical" href="https://aftercell-field.vercel.app/">
+  <meta property="og:title" content="Who checks the numbers after the show?">
+  <meta property="og:description" content="Ten volunteers. One real spreadsheet each. Share only counts, even if the tool fails.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://aftercell-field.vercel.app/">
+  <meta property="og:image" content="https://aftercell-field.vercel.app/volunteer.png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Aftercell field test for 10 people who handle settlements, quotes or recurring reports. Bring one messy file. It stays on your device.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/mark.svg">
+  <link rel="stylesheet" href="/field.css">
+  <script type="module" src="/field.js"></script>
+</head>
+<body>
+<header class="frame"><div class="logo"><img src="/mark.svg" width="35" height="35" alt="">Aftercell</div><span class="kicker">Field test &nbsp; / &nbsp; 01</span></header>
+<main class="frame">
+  <noscript>This voluntary test needs JavaScript so it can check your counts on your device.</noscript>
+  <div class="spread" id="intro">
+    <div class="lead">
+      <p class="kicker">Settlements &amp; quotes</p>
+      <h1>Who checks the numbers <em>after the show?</em></h1>
+      <p>We’re looking for ten people who settle shows, price quotes or reconcile recurring reports. Try Aftercell with one messy file. A failed attempt is useful too.</p>
+      <p class="small">Built by <a href="https://github.com/knightssav">Nick Savage</a> at <a href="https://savageaistudios.com/">Savage AI Studios</a>.</p>
+    </div>
+    <section class="ticket" aria-labelledby="first">
+      <h2 id="first">Join the first ten</h2>
+      <div class="stub"><span>Round 01</span><span id="places">Checking availability…</span></div>
+      <div class="pad">
+        <p><strong>Pick a file and sheet before you start.</strong> Then try the example and your own file on a computer, without a walkthrough. Your files stay on your device.</p>
+        <p>Return only the 18 numbers you review. We keep your place even if you get stuck.</p>
+        <p class="date">Due Jan 1, 2027 · 10:47 UTC</p>
+        <div id="join-controls">
+          <label><input id="ready" type="checkbox"><span>I’ve chosen a file I can use and haven’t seen the example or tried the test before.</span></label>
+          <label><input id="consent" type="checkbox"><span>I agree to reserve one place using a random code and time. Sharing counts is optional.</span></label>
+          <button id="join" class="primary" disabled>Reserve my place</button>
+        </div>
+        <p id="no-seats" hidden></p>
+      </div>
+    </section>
+  </div>
+  <section id="active" class="flow" hidden>
+    <p class="kicker">Round 01 &nbsp; / &nbsp; Place reserved</p>
+    <h1 tabindex="-1">Two tasks, <em>one try.</em></h1>
+    <p>Keep this tab open. Run the field test in a new tab, then return here by January 1 at 10:47 UTC. If your chosen file fails, report the block. Please don’t swap in a different file.</p>
+    <a id="test" class="primary" href="https://aftercell-xlsx.vercel.app/field-test/" rel="noopener noreferrer" target="_blank">Open the field test in a new tab ↗</a>
+    <section class="paper">
+      <h2>Return your counts</h2>
+      <label class="plain" for="line">Use “Copy numbers” at the end of the test and paste that single row below.</label>
+      <p class="small">Only 18 whole numbers are accepted. No documents, names or spreadsheet cells.</p>
+      <textarea id="line" maxlength="220" rows="3" autocomplete="off" autocapitalize="off" spellcheck="false" aria-describedby="check" placeholder="Paste the counts here"></textarea>
+      <p id="check" role="status" class="small"></p>
+      <section id="review" hidden>
+        <h3>These are the 18 numbers you’ll send</h3>
+        <dl id="numbers"></dl>
+        <p class="small">1 means yes, 0 means no for yes-or-no questions. Counts may reveal the size of a job. Your first submission is final.</p>
+        <label><input id="agree" type="checkbox"><span>I’ve checked the numbers and agree to send them privately to the Aftercell team.</span></label>
+        <button class="primary" type="button" disabled id="send">Send these 18 numbers</button>
+      </section>
+    </section>
+  </section>
+  <section id="done" class="flow" hidden>
+    <p class="kicker">First attempt &nbsp; / &nbsp; Received</p>
+    <h1 tabindex="-1">Thank you for <em>trying it.</em></h1>
+    <p>We recorded your first row. You don’t need to post anything on GitHub. An unsuccessful attempt matters just as much as a successful one.</p>
+    <details id="check-in">
+      <summary>Optional follow-up by January 6 at 10:47 UTC</summary>
+      <p>Come back after using Aftercell in real work. Use your private return link below. The example alone doesn’t count.</p>
+      <div id="week-fields"></div>
+      <label class="plain" for="minutes">Estimated minutes saved. Use a negative number for time lost.</label>
+      <input type="number" id="minutes" step="1" min="-10080" max="10080">
+      <label><input id="week-consent" type="checkbox"><span>I agree to share these four numbers privately, once.</span></label>
+      <button class="primary" type="button" id="week-send" disabled>Send follow-up</button>
+    </details>
+    <p id="week-saved" hidden>Follow-up received. Thank you.</p>
+  </section>
+  <p id="notice" tabindex="-1" role="alert" hidden></p>
+  <div id="continuation" hidden>
+    <section class="flow" id="resume" hidden>
+      <p class="kicker">Your private return link</p>
+      <h1 tabindex="-1">Resume <em>your place.</em></h1>
+      <p>You can continue without reserving another place. Your saved numbers are never displayed here.</p>
+      <button type="button" id="continue" class="primary">Continue privately</button>
+    </section>
+    <div id="private" class="flow">
+      <details>
+        <summary>Keep a private return link</summary>
+        <p>Save this link if you’ll close the tab or return later. It can be used to submit in your place. Never share it. The link contains a random code and no counts.</p>
+        <button id="save" class="link" type="button">Copy my private link</button>
+        <label id="manual-save" class="plain" hidden>Copy your private link<input id="saved-url" type="text" readonly spellcheck="false"></label>
+      </details>
+    </div>
+  </div>
+  <section class="foot">
+    <div>
+      <h2>What stays private?</h2>
+      <p>The test runs in your browser. This separate page never asks for the file. No account, contact details or public reply are needed.</p>
+      <details><summary>How participation works</summary>
+        <p>We reserve up to ten places in order. A random code stays in this tab for the session. The organizers store its hash and submission times in a private Vercel store. Enrollment records remain even when someone stops. No advertising trackers.</p>
+        <p>The 18 numbers include elapsed seconds, yes-or-no answers and first-pass counts. The optional one-week check-in uses four more numbers. Only aggregate results may be shared. The private online record is set to expire 30 days after its last update.</p>
+        <p>Vercel handles web requests and may process standard network metadata such as IP addresses. Counts may reveal scale. If you’re unsure about sharing them, skip the submission. You can also <a href="https://aftercell-xlsx.vercel.app/field-test/" rel="noreferrer">try the local test without enrolling</a>.</p>
+      </details>
+    </div>
+    <div id="invite">
+      <h2>Know someone who does this?</h2>
+      <p>Send the public invitation by itself so they can try the test without hints.</p>
+      <div class="actions"><button id="share" hidden>Share invitation</button><button id="copy-invite" class="link">Copy public invitation</button></div>
+      <label id="manual-copy" class="plain" hidden>Copy this invitation<textarea id="share-value" readonly rows="5"></textarea></label>
+      <p id="share-note" role="status" class="small"></p>
+      <p class="small">Invitation cards &nbsp; <a href="/invite.png" download>Portrait</a> &nbsp;·&nbsp; <a href="/volunteer.png" download>Landscape</a></p>
+    </div>
+  </section>
+</main>
+<footer class="frame"><span>Aftercell · Savage AI Studios</span><a href="/LICENSES.txt">Licenses</a></footer>
+</body>
+</html>

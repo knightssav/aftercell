@@ -1,10 +1,12 @@
 # The first 48 hours
 
-This is a prospective self-report protocol for an early public release. It has no observations yet. App downloads, issue comments, synthetic runs and stars do not count as completed human trials.
+This is a prospective self-report protocol for an early public release. Only actual voluntary participation counts. The original 48-hour window ends January 1, 2027 at 10:47 UTC. App downloads, issue comments, synthetic runs and stars do not count as completed human trials.
 
 ## Invite ten people
 
-Start one 48-hour window at the public release time. Keep the first ten participating operators in order. Use the same ten slots throughout, including if someone gives up. Prefer people who already price shows, reconcile settlements or handle recurring quotes. Give them [this direct test link](https://aftercell-xlsx.vercel.app/field-test/) without a walkthrough, answer key or suggested real file.
+Start one 48-hour window at the public release time. Keep the first ten participating operators in order. Use the same ten slots throughout, including if someone gives up. Prefer people who already price shows, reconcile settlements or handle recurring quotes. For this round, give them only the [answer-free invitation](https://aftercell-field.vercel.app/). No walkthrough, answer key or suggested real file. The original [local exercise](https://aftercell-xlsx.vercel.app/field-test/) also works without enrollment.
+
+Public recruitment began with [the volunteer call](https://github.com/knightssav/aftercell/issues/1). During the first day, a separate voluntary return page was added so people without a private email invitation can participate without posting results on GitHub. It preserves the same tasks, timing, first ten slots and 18-number schema. Reservations count in order even when someone drops out. A local practice run does not reserve a place. Reconcile any earlier direct invitations before interpreting the cohort. Do not fill missing slots with replacements.
 
 > Please choose one messy file you already use, with permission, before you start. Try the two tasks by yourself. If the second file fails, count it. Please return only the line of numbers the page prepares. Keep all documents, images and identifying details on your device.
 
@@ -19,7 +21,7 @@ Passing the protocol measures comprehension and whether the test could run. It d
 
 ## Counts only
 
-In the app, **Source → First-pass counts → Save counts only** uses the approved source, ignoring later model edits, choices and repairs. Never alter the approved source to improve a field score. The test page accepts an automatic counts receipt on device or a report of a blocked attempt. It has no submission endpoint. Nothing is sent until the participant chooses to share the row through the invitation channel.
+In the app, **Source → First-pass counts → Save counts only** uses the approved source, ignoring later model edits, choices and repairs. Never alter the approved source to improve a field score. The test page accepts an automatic counts receipt on device or a report of a blocked attempt. It has no submission endpoint. For volunteers, the [separate return page](../field/README.md) reserves a place by consent, then accepts only reviewed counts with another explicit action. The spreadsheet never passes between the sites. A separate private invitation is also a valid way to share counts. Never send the same attempt through both routes.
 
 The row has 18 tab-separated nonnegative integers. Keep the raw sheet, output workbook, images, names, paths, labels, addresses, formulas, amounts, free text, JSON and links private. Even a count can reveal scale. Share only if comfortable.
 

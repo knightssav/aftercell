@@ -118,9 +118,11 @@ See the [evaluation guide](bench/README.md) for the exact denominators, unsucces
 
 ## First 48 hours
 
-[Join the field test](https://aftercell-xlsx.vercel.app/field-test/) · [Read the protocol](docs/Field-test.md)
+[Volunteer invitation](https://aftercell-field.vercel.app/) · [Run locally without enrolling](https://aftercell-xlsx.vercel.app/field-test/) · [Read the protocol](docs/Field-test.md)
 
-The first ten testers run the example **and** one of their own messy files, uncoached. Choose the real file before opening the demo. Use **Source → First-pass counts** for the original automatic result. Keep blocked imports and zero proposals in the count. Share only the requested numbers with the organizer. Please keep real files, screenshots, names, values and formulas private.
+Seen the example? Help find someone who hasn’t. Send only **https://aftercell-field.vercel.app/**. The [volunteer call](https://github.com/knightssav/aftercell/issues/1) is open to people who settle shows, price quotes or reconcile reports. The [separate opt-in page](field/README.md) has no workbook upload. It lets volunteers inspect 18 numbers and decide whether to send them privately. The first round closes January 1, 2027 at 10:47 UTC.
+
+The first ten testers run the example **and** one of their own messy files, uncoached. Choose the real file before opening the demo. Use **Source → First-pass counts** for the original automatic result. Keep blocked imports and zero proposals in the count. Return only the requested numbers using the private volunteer page or your original private invitation channel. Please keep real files, screenshots, names, values and formulas private.
 
 ## Boundaries and privacy
 

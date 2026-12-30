@@ -106,7 +106,7 @@ with sync_playwright() as pw:
     widths(p,'home')
     external={link.get_attribute('href') for link in p.locator('a[href^="https://"]').all()}
     assert external=={'https://github.com/knightssav/aftercell','https://github.com/knightssav',
-                      'https://savageaistudios.com/'},external
+                      'https://savageaistudios.com/','https://aftercell-field.vercel.app/'},external
     assert p.locator('meta[property="og:image"]').get_attribute('content')=='https://aftercell-xlsx.vercel.app/payouts.png'
     for price in range(25,101):
         p.locator('#price').fill(str(price))
